@@ -1,0 +1,569 @@
+{
+  "title": "Roots Bible",
+  "language": "en",
+  "edition": "2026.12.1",
+  "status": "AI-drafted, awaiting qualified language and editorial review",
+  "source": "https://www.rootsbible.com/",
+  "schema": 1,
+  "fields": [
+    "book",
+    "chapter",
+    "verse",
+    "text"
+  ],
+  "numbering": "Roots (Hebrew OT, Greek NT)",
+  "chapters": 1189,
+  "references": 31170,
+  "nonempty": 31155,
+  "emptyReferences": [
+    "MAT.17.21",
+    "MAT.18.11",
+    "MAT.23.14",
+    "MRK.7.16",
+    "MRK.9.44",
+    "MRK.9.46",
+    "MRK.11.26",
+    "MRK.15.28",
+    "LUK.17.36",
+    "LUK.23.17",
+    "JHN.5.4",
+    "ACT.8.37",
+    "ACT.15.34",
+    "ACT.24.7",
+    "ACT.28.29"
+  ],
+  "books": [
+    {
+      "id": "GEN",
+      "name": "Genesis",
+      "chapters": 50,
+      "references": 1533,
+      "file": "books/GEN.json",
+      "sha256": "cbb1bb1805da3e7e59cde95eb09a06bd8e94b6d068b801b06e3b924e172bb582"
+    },
+    {
+      "id": "EXO",
+      "name": "Exodus",
+      "chapters": 40,
+      "references": 1213,
+      "file": "books/EXO.json",
+      "sha256": "000995cce3df3eec17325da16861e616b43b8b8c76c3db1db1fd32b40beac67f"
+    },
+    {
+      "id": "LEV",
+      "name": "Leviticus",
+      "chapters": 27,
+      "references": 859,
+      "file": "books/LEV.json",
+      "sha256": "62b67ea24872894cb10ba23f200a21165e8b9ac8a0b9da4009c2670ed3bb4a44"
+    },
+    {
+      "id": "NUM",
+      "name": "Numbers",
+      "chapters": 36,
+      "references": 1289,
+      "file": "books/NUM.json",
+      "sha256": "f53dab87dcfe751ac6156e391c896451c04736b79a6ca342dd0233e4338db8a8"
+    },
+    {
+      "id": "DEU",
+      "name": "Deuteronomy",
+      "chapters": 34,
+      "references": 959,
+      "file": "books/DEU.json",
+      "sha256": "002c4e45015f24543fd5ab84865517e5be3088847d78d8b0995932412ee7c4ec"
+    },
+    {
+      "id": "JOS",
+      "name": "Joshua",
+      "chapters": 24,
+      "references": 658,
+      "file": "books/JOS.json",
+      "sha256": "68c427ae49666abb1d658be36042168e44c861693daee2f245ee4811e60d9acc"
+    },
+    {
+      "id": "JDG",
+      "name": "Judges",
+      "chapters": 21,
+      "references": 618,
+      "file": "books/JDG.json",
+      "sha256": "c6eab66025ed84639ad32f33611e19f34363c4a3c575f1cf44dfaa6374ae698f"
+    },
+    {
+      "id": "RUT",
+      "name": "Ruth",
+      "chapters": 4,
+      "references": 85,
+      "file": "books/RUT.json",
+      "sha256": "f00fa86e7f89723ee84b3b6d0e8a79904aff1d755ad62e24ae881b5a152ffe64"
+    },
+    {
+      "id": "1SA",
+      "name": "1 Samuel",
+      "chapters": 31,
+      "references": 811,
+      "file": "books/1SA.json",
+      "sha256": "2cae5dd3af1e33affb9d9d0dbb56255f4c75bcb398df9b3f07669b38d154c110"
+    },
+    {
+      "id": "2SA",
+      "name": "2 Samuel",
+      "chapters": 24,
+      "references": 695,
+      "file": "books/2SA.json",
+      "sha256": "453ad69844419018513378bd45955515dea84d7e66bd43138cae757fa61f3dcd"
+    },
+    {
+      "id": "1KI",
+      "name": "1 Kings",
+      "chapters": 22,
+      "references": 817,
+      "file": "books/1KI.json",
+      "sha256": "644024a3bca1f34eed4eeaf90a5fc6321f05050a86eb0b56981b4651812ae27a"
+    },
+    {
+      "id": "2KI",
+      "name": "2 Kings",
+      "chapters": 25,
+      "references": 719,
+      "file": "books/2KI.json",
+      "sha256": "6247395a4989bfb655a870dfb0e55b45d72144eda9990cd47520059b9f9bb160"
+    },
+    {
+      "id": "1CH",
+      "name": "1 Chronicles",
+      "chapters": 29,
+      "references": 943,
+      "file": "books/1CH.json",
+      "sha256": "c943c3a2d58e2ef6ab61d3c7e65b92220b17bdaaf8b6305d44daea395fccced8"
+    },
+    {
+      "id": "2CH",
+      "name": "2 Chronicles",
+      "chapters": 36,
+      "references": 822,
+      "file": "books/2CH.json",
+      "sha256": "200d5fd64935b370ba9eee9cf955b5ec118f3c5d1885a5b9a2d03d7f77467b37"
+    },
+    {
+      "id": "EZR",
+      "name": "Ezra",
+      "chapters": 10,
+      "references": 280,
+      "file": "books/EZR.json",
+      "sha256": "932e7a481ce1ecd2693f7a55d94cd6e7e53b220889042ab51aa362744ec05fee"
+    },
+    {
+      "id": "NEH",
+      "name": "Nehemiah",
+      "chapters": 13,
+      "references": 405,
+      "file": "books/NEH.json",
+      "sha256": "3a25050aecf869807b05b039cf8b83a1cff031d23268f312285eb8655928e682"
+    },
+    {
+      "id": "EST",
+      "name": "Esther",
+      "chapters": 10,
+      "references": 167,
+      "file": "books/EST.json",
+      "sha256": "ea40e3669fc6ddee77b3d87def8529e466b038ce32fe3bc556500006576b6752"
+    },
+    {
+      "id": "JOB",
+      "name": "Job",
+      "chapters": 42,
+      "references": 1070,
+      "file": "books/JOB.json",
+      "sha256": "af8ee1882578e45a71cd5a0f355715b1a2492d7b32adaf5db8f30958af0a7043"
+    },
+    {
+      "id": "PSA",
+      "name": "Psalms",
+      "chapters": 150,
+      "references": 2527,
+      "file": "books/PSA.json",
+      "sha256": "5750fc4cc27907d7ad7b5bcc69907d73a1ee880b56aa707b0fc1e432710834eb"
+    },
+    {
+      "id": "PRO",
+      "name": "Proverbs",
+      "chapters": 31,
+      "references": 915,
+      "file": "books/PRO.json",
+      "sha256": "909e2950bb00d5a82ae35c6147cd96684a23adaa9d1e6c54fb157b86978c791b"
+    },
+    {
+      "id": "ECC",
+      "name": "Ecclesiastes",
+      "chapters": 12,
+      "references": 222,
+      "file": "books/ECC.json",
+      "sha256": "5004c0a718ed76131b59c1f22836a3b443788d94b03dd78a468c77705d41f012"
+    },
+    {
+      "id": "SNG",
+      "name": "Song of Songs",
+      "chapters": 8,
+      "references": 117,
+      "file": "books/SNG.json",
+      "sha256": "878dc6d8e7834c92e1c71ac4280ef4ea9f4ddae02b1c74ee3b9154e6d8bedfbd"
+    },
+    {
+      "id": "ISA",
+      "name": "Isaiah",
+      "chapters": 66,
+      "references": 1291,
+      "file": "books/ISA.json",
+      "sha256": "a14ef96899bfa3efb1f9a8fcd1d1646c28abfd668a6f0253d89b56f4023c7fe7"
+    },
+    {
+      "id": "JER",
+      "name": "Jeremiah",
+      "chapters": 52,
+      "references": 1364,
+      "file": "books/JER.json",
+      "sha256": "9558064fb4da68a5f0e44498178ddf7b0c8fb1465c2a396e625ec686af50dc31"
+    },
+    {
+      "id": "LAM",
+      "name": "Lamentations",
+      "chapters": 5,
+      "references": 154,
+      "file": "books/LAM.json",
+      "sha256": "c761ef8c0d924ce56c8b502dca7647589c5d3ab13cf780af08b5327256ba821d"
+    },
+    {
+      "id": "EZK",
+      "name": "Ezekiel",
+      "chapters": 48,
+      "references": 1273,
+      "file": "books/EZK.json",
+      "sha256": "4b333c71fc805eb6412a238341fa2bb51c61626b7606018163996aab5de97915"
+    },
+    {
+      "id": "DAN",
+      "name": "Daniel",
+      "chapters": 12,
+      "references": 357,
+      "file": "books/DAN.json",
+      "sha256": "257dd480c70d9da8db516f0b8f2f65415c9d96d11f2a86ec7a6ee18b26ea2c01"
+    },
+    {
+      "id": "HOS",
+      "name": "Hosea",
+      "chapters": 14,
+      "references": 197,
+      "file": "books/HOS.json",
+      "sha256": "38e1f0938678cb46502e78011e9b93dd9ed6b070228c428e28bf482d13285b7a"
+    },
+    {
+      "id": "JOL",
+      "name": "Joel",
+      "chapters": 4,
+      "references": 73,
+      "file": "books/JOL.json",
+      "sha256": "c12558837a5e54141e2204b7fdc101d343b9036057de9865578f0eee4d26605f"
+    },
+    {
+      "id": "AMO",
+      "name": "Amos",
+      "chapters": 9,
+      "references": 146,
+      "file": "books/AMO.json",
+      "sha256": "ece1d38a93baf1e336ded176aad07db380b5ac5c096f8ac971ba3d85fe9197e9"
+    },
+    {
+      "id": "OBA",
+      "name": "Obadiah",
+      "chapters": 1,
+      "references": 21,
+      "file": "books/OBA.json",
+      "sha256": "8ad5b0efdafba5bb84f011ee35c62cd34d4aac3b409530b6b030eea98fc96bfc"
+    },
+    {
+      "id": "JON",
+      "name": "Jonah",
+      "chapters": 4,
+      "references": 48,
+      "file": "books/JON.json",
+      "sha256": "c757765c4d838fd96552d53a75c6fd6188ef597dc73d694c3c7b4532d46fed9a"
+    },
+    {
+      "id": "MIC",
+      "name": "Micah",
+      "chapters": 7,
+      "references": 105,
+      "file": "books/MIC.json",
+      "sha256": "09d21d13ad697ec7871baa4abca3e7ae4b313b4d2c9e2884dfbc479bbe82c892"
+    },
+    {
+      "id": "NAM",
+      "name": "Nahum",
+      "chapters": 3,
+      "references": 47,
+      "file": "books/NAM.json",
+      "sha256": "82e23f7bf3ea66f4fc8983f9e815247871b5f20f115e88a7330de6d154229671"
+    },
+    {
+      "id": "HAB",
+      "name": "Habakkuk",
+      "chapters": 3,
+      "references": 56,
+      "file": "books/HAB.json",
+      "sha256": "9ff6d487b0aebed56a67cfb964cb86e7c8d75107ca116854dc48924ab3280f7f"
+    },
+    {
+      "id": "ZEP",
+      "name": "Zephaniah",
+      "chapters": 3,
+      "references": 53,
+      "file": "books/ZEP.json",
+      "sha256": "bc0fa11629ce3b86f561fc7b844795c774888fb476091aa424293e5d50569895"
+    },
+    {
+      "id": "HAG",
+      "name": "Haggai",
+      "chapters": 2,
+      "references": 38,
+      "file": "books/HAG.json",
+      "sha256": "ecb07a7efc5489f05b483411e91939de752b0cdf96a81132aff4bdb5940d0ce1"
+    },
+    {
+      "id": "ZEC",
+      "name": "Zechariah",
+      "chapters": 14,
+      "references": 211,
+      "file": "books/ZEC.json",
+      "sha256": "04bbd513da5e1e19a86d3282f044aa6cf0ea1a82064a5022a04f4b49275be3ca"
+    },
+    {
+      "id": "MAL",
+      "name": "Malachi",
+      "chapters": 3,
+      "references": 55,
+      "file": "books/MAL.json",
+      "sha256": "21c32c568c8c7a7babb78f75cc990082d786fcdc058af4a72b3b315536e8c79b"
+    },
+    {
+      "id": "MAT",
+      "name": "Matthew",
+      "chapters": 28,
+      "references": 1071,
+      "file": "books/MAT.json",
+      "sha256": "3ec92c201f70a46cad305acc96632da860298ef008830fbb478586f438d5957f"
+    },
+    {
+      "id": "MRK",
+      "name": "Mark",
+      "chapters": 16,
+      "references": 678,
+      "file": "books/MRK.json",
+      "sha256": "b17ba5eb45bb3bfa57f76f128cb7521fe6fd977ccc9ac4db30b16e699bc73aa9"
+    },
+    {
+      "id": "LUK",
+      "name": "Luke",
+      "chapters": 24,
+      "references": 1151,
+      "file": "books/LUK.json",
+      "sha256": "d1d1c4969ba7d60a69aeac3c575bc7bdca34dc76fede907ab7844886660d0909"
+    },
+    {
+      "id": "JHN",
+      "name": "John",
+      "chapters": 21,
+      "references": 879,
+      "file": "books/JHN.json",
+      "sha256": "47d102a991cfbac6ba0beed460ada9d9c335c4d53ac39b4cc322bbe58c2ea559"
+    },
+    {
+      "id": "ACT",
+      "name": "Acts",
+      "chapters": 28,
+      "references": 1006,
+      "file": "books/ACT.json",
+      "sha256": "3bc74dc93b57070750787a212e0f1854208007e0f27c5b723af87e08660bab9d"
+    },
+    {
+      "id": "ROM",
+      "name": "Romans",
+      "chapters": 16,
+      "references": 433,
+      "file": "books/ROM.json",
+      "sha256": "435475cb205617dfc7c17c295fb0cd72e3197543e96ea9892d5fcf4beb883a15"
+    },
+    {
+      "id": "1CO",
+      "name": "1 Corinthians",
+      "chapters": 16,
+      "references": 437,
+      "file": "books/1CO.json",
+      "sha256": "3a8cd3f6d1e03c66fcb018d642c83ce5591da44d35cb3e3788fd50ee16e6df4a"
+    },
+    {
+      "id": "2CO",
+      "name": "2 Corinthians",
+      "chapters": 13,
+      "references": 256,
+      "file": "books/2CO.json",
+      "sha256": "b223abe03760e7b615276c8b1e55284bf6f96cefac948754d360b9de66adcabd"
+    },
+    {
+      "id": "GAL",
+      "name": "Galatians",
+      "chapters": 6,
+      "references": 149,
+      "file": "books/GAL.json",
+      "sha256": "b509a3731ad3cf26222cc98663a44793dfdaccf547aaa5d46cd9dea49403de3a"
+    },
+    {
+      "id": "EPH",
+      "name": "Ephesians",
+      "chapters": 6,
+      "references": 155,
+      "file": "books/EPH.json",
+      "sha256": "a9878493e02abe9435ea63582676516970dee6a4fc9204a0c199cc385822e6df"
+    },
+    {
+      "id": "PHP",
+      "name": "Philippians",
+      "chapters": 4,
+      "references": 104,
+      "file": "books/PHP.json",
+      "sha256": "9c554f5e8be66271a512b2b495a469e058e02ad26fb69b6960bde5e368e70baa"
+    },
+    {
+      "id": "COL",
+      "name": "Colossians",
+      "chapters": 4,
+      "references": 95,
+      "file": "books/COL.json",
+      "sha256": "33973adc8e5e3094be5bc654e0b9d4601504a84295715d6dc6af8e83624d1d08"
+    },
+    {
+      "id": "1TH",
+      "name": "1 Thessalonians",
+      "chapters": 5,
+      "references": 89,
+      "file": "books/1TH.json",
+      "sha256": "7495a6ad067650108f7f4bfb272ceccfa34a55a711dd69a37e98cd1c6b481352"
+    },
+    {
+      "id": "2TH",
+      "name": "2 Thessalonians",
+      "chapters": 3,
+      "references": 47,
+      "file": "books/2TH.json",
+      "sha256": "7033cba79eb680e5badeb84e723494e6a48746e093a9652d5f94a25476e5928f"
+    },
+    {
+      "id": "1TI",
+      "name": "1 Timothy",
+      "chapters": 6,
+      "references": 113,
+      "file": "books/1TI.json",
+      "sha256": "c0fca0e329de0ed7aec2d07a3233e2ac87e2ff8c933e731ddb08d065e7c9a787"
+    },
+    {
+      "id": "2TI",
+      "name": "2 Timothy",
+      "chapters": 4,
+      "references": 83,
+      "file": "books/2TI.json",
+      "sha256": "e195f61c4545e369273bb73b4a2a76f0adda9240a7222de71f63fff928a09077"
+    },
+    {
+      "id": "TIT",
+      "name": "Titus",
+      "chapters": 3,
+      "references": 46,
+      "file": "books/TIT.json",
+      "sha256": "4f38352d92826a3328f07921e5645850f53c4e11cdb3dac51889cc8202accc20"
+    },
+    {
+      "id": "PHM",
+      "name": "Philemon",
+      "chapters": 1,
+      "references": 25,
+      "file": "books/PHM.json",
+      "sha256": "38c99101879fccd268f5a707d09a41dfacd290ff65dfb1f49ab18bd41950d5c2"
+    },
+    {
+      "id": "HEB",
+      "name": "Hebrews",
+      "chapters": 13,
+      "references": 303,
+      "file": "books/HEB.json",
+      "sha256": "49aa5422f8be36b8849fec9f03e3a97d729f0f35a47993f444c1afeb22f8e7cd"
+    },
+    {
+      "id": "JAS",
+      "name": "James",
+      "chapters": 5,
+      "references": 108,
+      "file": "books/JAS.json",
+      "sha256": "990e36d3a60c6608df4eabcf639ee408135f81783a2db7f6a6c41c3f0a641b27"
+    },
+    {
+      "id": "1PE",
+      "name": "1 Peter",
+      "chapters": 5,
+      "references": 105,
+      "file": "books/1PE.json",
+      "sha256": "c6571c70b21156d4e65470dbd07a3adb341f6a8e0f1257df1c673069f2efb453"
+    },
+    {
+      "id": "2PE",
+      "name": "2 Peter",
+      "chapters": 3,
+      "references": 61,
+      "file": "books/2PE.json",
+      "sha256": "93dddad327534760a3486f57d375f1b9517355c56d63d02926e48a03b1fe44a4"
+    },
+    {
+      "id": "1JN",
+      "name": "1 John",
+      "chapters": 5,
+      "references": 105,
+      "file": "books/1JN.json",
+      "sha256": "260ab5e6de1f80cda05406f0cd1245013ea15d99434458a7d6a829c1ca117757"
+    },
+    {
+      "id": "2JN",
+      "name": "2 John",
+      "chapters": 1,
+      "references": 13,
+      "file": "books/2JN.json",
+      "sha256": "e20d5e3397b76abf60a4bcb5b2bf8d45c4364268e6d8e811d78d20a998fab303"
+    },
+    {
+      "id": "3JN",
+      "name": "3 John",
+      "chapters": 1,
+      "references": 15,
+      "file": "books/3JN.json",
+      "sha256": "37aa81572470c366a55c2f6b1bac72df09fc6dec27da5841ef2421be372627ae"
+    },
+    {
+      "id": "JUD",
+      "name": "Jude",
+      "chapters": 1,
+      "references": 25,
+      "file": "books/JUD.json",
+      "sha256": "8c7d33d0a29dd5e88cbefbe0c35e2dfe35589d6ae07a3812016f8fd6ce9dc2fd"
+    },
+    {
+      "id": "REV",
+      "name": "Revelation",
+      "chapters": 22,
+      "references": 405,
+      "file": "books/REV.json",
+      "sha256": "dc46110e243941e672fe38fb335300cff096b73b143a2df69ef79c2f338d9f87"
+    }
+  ],
+  "license": "CC-BY-ND-4.0",
+  "licenseFile": "LICENSE.md",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+  "download": "https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1/roots-bible-2026.12.1.zip"
+}
