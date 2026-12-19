@@ -4,8 +4,6 @@ You are adding Roots Bible to an app, a website or another project. This file is
 
 ## What you have
 
-The verses only, as they are read. No notes, word studies or evidence: those stay in the Roots app.
-
 - `chapters/{BOOK}/{chapter}.json` and `books/{BOOK}.json`: JSON arrays of `{"book","chapter","verse","text"}` in reading order.
 - `index.json`: the 66 books in order with `id`, `name`, `testament`, `chapters` and `verses` (verses per chapter). Build navigation from this without opening a book.
 - `manifest.json`: the edition and the SHA-256 hash of every book file.

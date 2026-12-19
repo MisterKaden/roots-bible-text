@@ -2,8 +2,6 @@
 
 Roots Bible is a new English translation of all 66 books, made from the Hebrew, Aramaic and Greek. The full text is free to use in any app, website, printed work or AI product, including commercial ones, under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/). There is no API key, no fee, no verse limit and no permission to request. Keep the wording as published and credit Roots.
 
-**This repository is the Bible text on its own: the verses as they are read, and nothing else.** It stands apart from the Roots app and website. The word studies, notes and evidence beneath each verse stay in the app and are not here.
-
 Every verse is one small record, the same in every file.
 
 ```json
