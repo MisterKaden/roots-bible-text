@@ -7,7 +7,7 @@ You are adding Roots Bible to an app, a website or another project. This file is
 - `chapters/{BOOK}/{chapter}.json` and `books/{BOOK}.json`: JSON arrays of `{"book","chapter","verse","text"}` in reading order.
 - `index.json`: the 66 books in order with `id`, `name`, `testament`, `chapters` and `verses` (verses per chapter). Build navigation from this without opening a book.
 - `manifest.json`: the edition and the SHA-256 hash of every book file.
-- `roots.sqlite`, `roots.jsonl` and `roots.txt` in the [release](https://github.com/MisterKaden/roots-bible-text/releases/tag/v2026.12.1).
+- `roots.sqlite`, `roots.jsonl` and `roots.txt` in the [release](https://github.com/MisterKaden/roots-bible-text/releases/tag/v2026.12.1-2).
 - `schema/` for validation and `examples/` for working code in Python, JavaScript, TypeScript, Swift and SQL.
 
 ## Choose a format

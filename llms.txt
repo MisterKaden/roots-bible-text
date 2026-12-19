@@ -23,9 +23,9 @@ Base, pinned to one edition so the text never changes:
 - One book: {base}/books/{BOOK}.json. A JSON array of records.
 - Index: {base}/index.json. Books in reading order with name, testament, chapter count and verses per chapter.
 - Manifest: {base}/manifest.json. The edition record with the SHA-256 hash of every book file.
-- Whole Bible, one record per line: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1/roots.jsonl
-- SQLite: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1/roots.sqlite with tables verses(book, chapter, verse, text) and books(position, id, name)
-- Plain text, one nonempty verse per line: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1/roots.txt
+- Whole Bible, one record per line: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1-2/roots.jsonl
+- SQLite: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1-2/roots.sqlite with tables verses(book, chapter, verse, text) and books(position, id, name)
+- Plain text, one nonempty verse per line: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1-2/roots.txt
 - Everything in one ZIP: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1/roots-bible-2026.12.1.zip
 
 The same paths work on https://raw.githubusercontent.com/MisterKaden/roots-bible-text/v2026.12.1-2/
