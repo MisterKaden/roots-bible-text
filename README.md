@@ -14,12 +14,12 @@ Every address below is public and pinned to one edition, so the text never chang
 
 | You need | Take | Address |
 | --- | --- | --- |
-| One chapter | [chapters/JHN/3.json](chapters/JHN/3.json), a few kilobytes | `https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-2/chapters/JHN/3.json` |
-| One book | [books/JHN.json](books/JHN.json) | `https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-2/books/JHN.json` |
-| Book names, order and verse counts | [index.json](index.json) | `https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-2/index.json` |
-| The whole Bible in one file | `roots.jsonl`, one verse per line | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1-2/roots.jsonl` |
-| A database | `roots.sqlite`, indexed by book, chapter and verse | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1-2/roots.sqlite` |
-| Plain text | `roots.txt`, one verse per line | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1-2/roots.txt` |
+| One chapter | [chapters/JHN/3.json](chapters/JHN/3.json), a few kilobytes | `https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-3/chapters/JHN/3.json` |
+| One book | [books/JHN.json](books/JHN.json) | `https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-3/books/JHN.json` |
+| Book names, order and verse counts | [index.json](index.json) | `https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-3/index.json` |
+| The whole Bible in one file | `roots.jsonl`, one verse per line | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1-3/roots.jsonl` |
+| A database | `roots.sqlite`, indexed by book, chapter and verse | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1-3/roots.sqlite` |
+| Plain text | `roots.txt`, one verse per line | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1-3/roots.txt` |
 | Everything, to bundle offline | The ZIP download | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1/roots-bible-2026.12.1.zip` |
 
 Also here: a [guide for AI tools](llms.txt), [rules for coding agents](AGENTS.md), [JSON Schema](schema/), [working code](examples/) in Python, JavaScript, TypeScript, Swift and SQL, and the [licence and credits](LICENSE.md).
@@ -49,7 +49,7 @@ Also here: a [guide for AI tools](llms.txt), [rules for coding agents](AGENTS.md
 ### JavaScript, in a browser or Node
 
 ```js
-const base = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-2";
+const base = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-3";
 const chapter = await (await fetch(`${base}/chapters/JHN/3.json`)).json();
 console.log(chapter.find(v => v.verse === 16).text);
 ```
@@ -59,7 +59,7 @@ console.log(chapter.find(v => v.verse === 16).text);
 ```python
 import json, urllib.request
 
-base = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-2"
+base = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-3"
 chapter = json.load(urllib.request.urlopen(f"{base}/chapters/JHN/3.json"))
 print(next(v["text"] for v in chapter if v["verse"] == 16))
 ```
@@ -73,7 +73,7 @@ SELECT text FROM verses WHERE book = 'JHN' AND chapter = 3 AND verse = 16;
 ### Command line
 
 ```bash
-curl -s https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-2/chapters/PSA/23.json
+curl -s https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-3/chapters/PSA/23.json
 ```
 
 The [examples](examples/) folder has more: a small library that reads references such as `John 3:16-18`, TypeScript types, a Swift model, full-text search in SQLite, passages prepared for AI retrieval, and a Bible reader in one HTML file. Every example was run against this edition.
@@ -174,7 +174,7 @@ There are 1,189 chapters and 31,170 references. The 15 entries in `emptyReferenc
 
 ### Editions and tags
 
-The text is edition **2026.12.1**. Tag `v2026.12.1` is the first release. Tag `v2026.12.1-2` is the same text with the chapter files, index, schema and examples added. A published tag never changes.
+The text is edition **2026.12.1**. Tag `v2026.12.1` is the first release. Tag `v2026.12.1-3` is the same text with the chapter files, index, schema and examples added. A published tag never changes.
 
 ## For your AI coding assistant
 

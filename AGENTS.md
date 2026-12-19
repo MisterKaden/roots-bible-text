@@ -7,7 +7,7 @@ You are adding Roots Bible to an app, a website or another project. This file is
 - `chapters/{BOOK}/{chapter}.json` and `books/{BOOK}.json`: JSON arrays of `{"book","chapter","verse","text"}` in reading order.
 - `index.json`: the 66 books in order with `id`, `name`, `testament`, `chapters` and `verses` (verses per chapter). Build navigation from this without opening a book.
 - `manifest.json`: the edition and the SHA-256 hash of every book file.
-- `roots.sqlite`, `roots.jsonl` and `roots.txt` in the [release](https://github.com/MisterKaden/roots-bible-text/releases/tag/v2026.12.1-2).
+- `roots.sqlite`, `roots.jsonl` and `roots.txt` in the [release](https://github.com/MisterKaden/roots-bible-text/releases/tag/v2026.12.1-3).
 - `schema/` for validation and `examples/` for working code in Python, JavaScript, TypeScript, Swift and SQL.
 
 ## Choose a format
@@ -22,7 +22,7 @@ You are adding Roots Bible to an app, a website or another project. This file is
 
 ## Steps
 
-1. Pin one tag, such as `v2026.12.1-2`. Do not read from `main` in production.
+1. Pin one tag, such as `v2026.12.1-3`. Do not read from `main` in production.
 2. Copy the files into the project, or fetch them from the pinned address. Check the book hashes against `manifest.json`. `python3 scripts/build.py --check` does this for a full copy.
 3. Key every record by `(book, chapter, verse)`. Keep the order of the files.
 4. Store and show `text` exactly as supplied, including punctuation and capitals such as `LORD`.
