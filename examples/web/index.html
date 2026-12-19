@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roots Bible reader</title>
+<style>
+  body { font: 1.1rem/1.7 Georgia, serif; max-width: 38rem; margin: 2rem auto; padding: 0 1rem; }
+  form { display: flex; gap: .5rem; font-family: system-ui, sans-serif; }
+  select, button { font: inherit; padding: .3rem .5rem; }
+  sup { color: #8a6d2c; font: .7em system-ui, sans-serif; margin-right: .2em; }
+  footer { font: .85rem system-ui, sans-serif; margin-top: 2rem; color: #555; }
+</style>
+<!-- A whole Bible reader in one file. No build step, no key, no server. -->
+<form id="pick">
+  <select id="book" aria-label="Book"></select>
+  <select id="chapter" aria-label="Chapter"></select>
+</form>
+<h1 id="title"></h1>
+<main id="text"></main>
+<footer><a href="https://www.rootsbible.com/">Roots Bible</a> · <a href="https://creativecommons.org/licenses/by-nd/4.0/">CC BY-ND 4.0</a> · <span id="edition"></span></footer>
+<script type="module">
+  import { Roots } from "../javascript/roots.mjs";
+
+  const bible = await Roots.load();
+  const book = document.getElementById("book");
+  const chapter = document.getElementById("chapter");
+
+  for (const b of bible.index.books) book.add(new Option(b.name, b.id));
+  book.value = "JHN";
+  document.getElementById("edition").textContent = bible.index.edition;
+
+  function fillChapters() {
+    chapter.replaceChildren();
+    for (let n = 1; n <= bible.books[book.value].chapters; n++) chapter.add(new Option(n, n));
+  }
+
+  async function show() {
+    const verses = await bible.chapter(book.value, Number(chapter.value));
+    document.getElementById("title").textContent = bible.reference(book.value, chapter.value);
+    const text = document.getElementById("text");
+    text.replaceChildren();
+    for (const v of verses) {
+      if (!v.text) continue; // intentionally empty references keep their number and show nothing
+      const number = document.createElement("sup");
+      number.textContent = v.verse;
+      text.append(number, v.text + " ");
+    }
+  }
+
+  book.addEventListener("change", () => { fillChapters(); show(); });
+  chapter.addEventListener("change", show);
+  fillChapters();
+  chapter.value = "3";
+  show();
+</script>
+</html>

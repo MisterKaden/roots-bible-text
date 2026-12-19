@@ -1,0 +1,134 @@
+# Roots Bible
+
+> Roots Bible is a new English translation of all 66 books of the Bible, made from the Hebrew, Aramaic and Greek. The English text is free to use in any app, website, printed work or AI product, including commercial ones, under CC BY-ND 4.0. No API key, fee, verse limit or permission is needed. Keep the wording as published and credit Roots Bible. This repository holds the text as plain JSON, one record per verse.
+
+## The record
+
+Every file holds the same record. Book, chapter and verse together are the key.
+
+    {"book":"JHN","chapter":3,"verse":16,"text":"For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life."}
+
+- book: three-character USFM code, listed below
+- chapter: integer, from 1
+- verse: integer, from 1, with no gaps inside a chapter
+- text: string, UTF-8. Empty for the 15 references listed under Empty references
+
+## Addresses
+
+Base, pinned to one edition so the text never changes:
+
+    https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-2
+
+- One chapter: {base}/chapters/{BOOK}/{chapter}.json, for example {base}/chapters/JHN/3.json. A JSON array of records, a few kilobytes. Use this to read or quote a passage.
+- One book: {base}/books/{BOOK}.json. A JSON array of records.
+- Index: {base}/index.json. Books in reading order with name, testament, chapter count and verses per chapter.
+- Manifest: {base}/manifest.json. The edition record with the SHA-256 hash of every book file.
+- Whole Bible, one record per line: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1/roots.jsonl
+- SQLite: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1/roots.sqlite with tables verses(book, chapter, verse, text) and books(position, id, name)
+- Plain text, one nonempty verse per line: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1/roots.txt
+- Everything in one ZIP: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1/roots-bible-2026.12.1.zip
+
+The same paths work on https://raw.githubusercontent.com/MisterKaden/roots-bible-text/v2026.12.1-2/
+
+## Rules
+
+- Quote the text word for word from these files and name the translation as Roots Bible. Never complete, paraphrase as a quotation, or reword a verse.
+- Credit once where Scripture is shown: Roots Bible · CC BY-ND 4.0, linked to https://www.rootsbible.com/ and https://creativecommons.org/licenses/by-nd/4.0/
+- Changing the file format or the layout is allowed. Distributing changed wording is not.
+- Keep the numbering as supplied. Roots uses Hebrew Old Testament and Greek New Testament numbering, so a psalm heading can be verse 1. Check the mapping before aligning with another translation.
+- Keep empty references in the data and show nothing for them. Do not renumber.
+- Pin one tag. Upgrade only when the person you work for chooses a newer edition.
+
+## Facts
+
+- Scope: 66 books, 1,189 chapters, 31,170 verse references, 31,155 with text. No Apocrypha.
+- Language: present-day English.
+- Translated from: the Hebrew and Aramaic of the Leningrad Codex (Old Testament) and the SBL Greek New Testament. Roots is its own translation, not a revision of another English Bible.
+- Licence: Creative Commons Attribution-NoDerivatives 4.0 International, for the English translation text. Commercial use is allowed.
+- Not public domain: Roots keeps the copyright and licenses the text to everyone.
+- Edition: 2026.12.1, December 2026. Tag v2026.12.1-2 is the same text with chapter files, the index, schema and examples added.
+- Status: the first draft was made with AI from the Hebrew and Greek and awaits qualified language and editorial review. Every change to a verse is listed in public.
+- Corrections: https://www.rootsbible.com/contribute#suggest
+
+## Book codes
+
+- GEN Genesis, 50 chapters
+- EXO Exodus, 40 chapters
+- LEV Leviticus, 27 chapters
+- NUM Numbers, 36 chapters
+- DEU Deuteronomy, 34 chapters
+- JOS Joshua, 24 chapters
+- JDG Judges, 21 chapters
+- RUT Ruth, 4 chapters
+- 1SA 1 Samuel, 31 chapters
+- 2SA 2 Samuel, 24 chapters
+- 1KI 1 Kings, 22 chapters
+- 2KI 2 Kings, 25 chapters
+- 1CH 1 Chronicles, 29 chapters
+- 2CH 2 Chronicles, 36 chapters
+- EZR Ezra, 10 chapters
+- NEH Nehemiah, 13 chapters
+- EST Esther, 10 chapters
+- JOB Job, 42 chapters
+- PSA Psalms, 150 chapters
+- PRO Proverbs, 31 chapters
+- ECC Ecclesiastes, 12 chapters
+- SNG Song of Songs, 8 chapters
+- ISA Isaiah, 66 chapters
+- JER Jeremiah, 52 chapters
+- LAM Lamentations, 5 chapters
+- EZK Ezekiel, 48 chapters
+- DAN Daniel, 12 chapters
+- HOS Hosea, 14 chapters
+- JOL Joel, 4 chapters
+- AMO Amos, 9 chapters
+- OBA Obadiah, 1 chapter
+- JON Jonah, 4 chapters
+- MIC Micah, 7 chapters
+- NAM Nahum, 3 chapters
+- HAB Habakkuk, 3 chapters
+- ZEP Zephaniah, 3 chapters
+- HAG Haggai, 2 chapters
+- ZEC Zechariah, 14 chapters
+- MAL Malachi, 3 chapters
+- MAT Matthew, 28 chapters
+- MRK Mark, 16 chapters
+- LUK Luke, 24 chapters
+- JHN John, 21 chapters
+- ACT Acts, 28 chapters
+- ROM Romans, 16 chapters
+- 1CO 1 Corinthians, 16 chapters
+- 2CO 2 Corinthians, 13 chapters
+- GAL Galatians, 6 chapters
+- EPH Ephesians, 6 chapters
+- PHP Philippians, 4 chapters
+- COL Colossians, 4 chapters
+- 1TH 1 Thessalonians, 5 chapters
+- 2TH 2 Thessalonians, 3 chapters
+- 1TI 1 Timothy, 6 chapters
+- 2TI 2 Timothy, 4 chapters
+- TIT Titus, 3 chapters
+- PHM Philemon, 1 chapter
+- HEB Hebrews, 13 chapters
+- JAS James, 5 chapters
+- 1PE 1 Peter, 5 chapters
+- 2PE 2 Peter, 3 chapters
+- 1JN 1 John, 5 chapters
+- 2JN 2 John, 1 chapter
+- 3JN 3 John, 1 chapter
+- JUD Jude, 1 chapter
+- REV Revelation, 22 chapters
+
+## Empty references
+
+MAT 17:21, MAT 18:11, MAT 23:14, MRK 7:16, MRK 9:44, MRK 9:46, MRK 11:26, MRK 15:28, LUK 17:36, LUK 23:17, JHN 5:4, ACT 8:37, ACT 15:34, ACT 24:7, ACT 28:29
+
+## More
+
+- [README](README.md): quick start, what the licence allows, how Roots compares, common questions
+- [AGENTS.md](AGENTS.md): steps for a coding agent adding Roots to a project
+- [Schema](schema/verses.schema.json): JSON Schema for the verse records
+- [Examples](examples/README.md): Python, JavaScript, TypeScript, Swift, SQL and a one-file web reader
+- [Licence and source credits](LICENSE.md)
+- [Roots for developers](https://www.rootsbible.com/developers)
+- [How Roots is made](https://www.rootsbible.com/how)
