@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this text, credit Roots Bible and link to the licence."
 title: "Roots Bible: English translation"
 type: dataset
-abstract: "A new English translation of all 66 books of the Bible from the Hebrew, Aramaic and Greek. Free to use unchanged with credit, including commercially, under CC BY-ND 4.0. Supplied as per-book JSON, SQLite, JSON Lines and plain text."
+abstract: "A new English translation of all 66 books of the Bible from the Hebrew, Aramaic and Greek. Free to use unchanged with credit, including commercially, under CC BY-ND 4.0. Supplied as JSON by chapter and by book, SQLite, JSON Lines and plain text."
 authors:
   - name: "Roots Bible"
     website: "https://www.rootsbible.com/"
