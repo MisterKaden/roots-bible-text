@@ -25,18 +25,18 @@ Every file holds the same record. Book, chapter and verse together are the key.
 
 Base, pinned to one edition so the text never changes:
 
-    https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-3
+    https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2
 
 - One chapter: {base}/chapters/{BOOK}/{chapter}.json, for example {base}/chapters/JHN/3.json. A JSON array of records, a few kilobytes. Use this to read or quote a passage.
 - One book: {base}/books/{BOOK}.json. A JSON array of records.
 - Index: {base}/index.json. Books in reading order with name, testament, chapter count and verses per chapter.
 - Manifest: {base}/manifest.json. The edition record with the SHA-256 hash of every book file.
-- Whole Bible, one record per line: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1-3/roots.jsonl
-- SQLite: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1-3/roots.sqlite with tables verses(book, chapter, verse, text) and books(position, id, name)
-- Plain text, one nonempty verse per line: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1-3/roots.txt
-- Everything in one ZIP: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1/roots-bible-2026.12.1.zip
+- Whole Bible, one record per line: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2/roots.jsonl
+- SQLite: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2/roots.sqlite with tables verses(book, chapter, verse, text) and books(position, id, name)
+- Plain text, one nonempty verse per line: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2/roots.txt
+- Everything in one ZIP: https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2/roots-bible-2026.12.2.zip
 
-The same paths work on https://raw.githubusercontent.com/MisterKaden/roots-bible-text/v2026.12.1-3/
+The same paths work on https://raw.githubusercontent.com/MisterKaden/roots-bible-text/v2026.12.2/
 
 ## Rules
 
@@ -54,7 +54,7 @@ The same paths work on https://raw.githubusercontent.com/MisterKaden/roots-bible
 - Translated from: the Hebrew and Aramaic of the Leningrad Codex (Old Testament) and the SBL Greek New Testament. Roots is its own translation, not a revision of another English Bible.
 - Licence: Creative Commons Attribution-NoDerivatives 4.0 International, for the English translation text. Commercial use is allowed.
 - Not public domain: Roots keeps the copyright and licenses the text to everyone.
-- Edition: 2026.12.1, December 2026. Tag v2026.12.1-3 is the same text with chapter files, the index, schema and examples added.
+- Edition: 2026.12.2, December 2026, tag v2026.12.2. It renumbers edition 2026.12.1 (tags v2026.12.1 and v2026.12.1-3, still available) and changes no wording.
 - Status: the first draft was made with AI from the Hebrew and Greek and awaits qualified language and editorial review. Every change to a verse is listed in public.
 - Corrections: https://www.rootsbible.com/contribute#suggest
 

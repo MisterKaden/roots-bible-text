@@ -1,6 +1,6 @@
 # Changes
 
-## 2026.12.2 (not yet tagged)
+## 2026.12.2
 
 **Breaking change to references. No wording changed.**
 

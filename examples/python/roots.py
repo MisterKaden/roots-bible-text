@@ -20,7 +20,7 @@ import urllib.request
 from pathlib import Path
 
 # Pinned to one edition, so the text never changes under you.
-CDN = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-3"
+CDN = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2"
 
 # Names people write that differ from the name in index.json.
 ALIASES = {"psalm": "PSA", "song of solomon": "SNG", "revelations": "REV"}

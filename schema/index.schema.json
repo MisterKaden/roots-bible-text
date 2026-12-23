@@ -9,7 +9,7 @@
   "properties": {
     "title": { "type": "string" },
     "language": { "type": "string", "description": "BCP 47 language tag." },
-    "edition": { "type": "string", "description": "The edition of the text, such as 2026.12.1." },
+    "edition": { "type": "string", "description": "The edition of the text, such as 2026.12.2." },
     "license": { "type": "string", "description": "SPDX licence identifier." },
     "numbering": { "type": "string", "description": "The chapter and verse numbering the text follows." },
     "bookFile": { "type": "string", "description": "Path template for a book file. Replace {id}." },

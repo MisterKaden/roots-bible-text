@@ -9,7 +9,7 @@
 // Roots Bible · CC BY-ND 4.0 · https://www.rootsbible.com/
 
 // Pinned to one edition, so the text never changes under you.
-export const CDN = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-3";
+export const CDN = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2";
 
 // Names people write that differ from the name in index.json.
 const ALIASES = { psalm: "PSA", "song of solomon": "SNG", revelations: "REV" };
