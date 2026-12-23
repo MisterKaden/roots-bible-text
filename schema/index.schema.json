@@ -35,7 +35,12 @@
           "chapters": { "type": "integer", "minimum": 1 },
           "verses": {
             "type": "array",
-            "description": "Number of verses in each chapter. verses[0] is chapter 1.",
+            "description": "The last verse number of each chapter. verses[0] is chapter 1.",
+            "items": { "type": "integer", "minimum": 1 }
+          },
+          "titles": {
+            "type": "array",
+            "description": "Chapters that open with a title, held as verse 0. Present only for Psalms.",
             "items": { "type": "integer", "minimum": 1 }
           }
         }

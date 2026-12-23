@@ -8,7 +8,7 @@ export interface Verse {
   book: string;
   /** Chapter number, from 1. */
   chapter: number;
-  /** Verse number, from 1, with no gaps inside a chapter. */
+  /** Verse number, from 1, with no gaps inside a chapter. Verse 0 is a psalm's title. */
   verse: number;
   /** The English text. Empty for the references in `Index.emptyReferences`. */
   text: string;

@@ -42,7 +42,7 @@
     for (const v of verses) {
       if (!v.text) continue; // intentionally empty references keep their number and show nothing
       const number = document.createElement("sup");
-      number.textContent = v.verse;
+      number.textContent = v.verse || ""; // verse 0 is a psalm's title, shown without a number
       text.append(number, v.text + " ");
     }
   }

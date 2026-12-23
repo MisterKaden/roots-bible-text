@@ -1,5 +1,6 @@
 [
-{"book":"PSA","chapter":23,"verse":1,"text":"A Psalm of David. The LORD is my shepherd; I shall not want."},
+{"book":"PSA","chapter":23,"verse":0,"text":"A Psalm of David."},
+{"book":"PSA","chapter":23,"verse":1,"text":"The LORD is my shepherd; I shall not want."},
 {"book":"PSA","chapter":23,"verse":2,"text":"He makes me lie down in green pastures; he leads me beside waters of rest."},
 {"book":"PSA","chapter":23,"verse":3,"text":"He restores my soul; he guides me in paths of righteousness for his name’s sake."},
 {"book":"PSA","chapter":23,"verse":4,"text":"Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me."},

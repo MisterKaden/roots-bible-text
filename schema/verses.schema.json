@@ -17,10 +17,10 @@
           "description": "Three-character USFM book code, such as GEN, PSA, JHN, 1CO, REV."
         },
         "chapter": { "type": "integer", "minimum": 1, "description": "Chapter number, from 1." },
-        "verse": { "type": "integer", "minimum": 1, "description": "Verse number, from 1, with no gaps inside a chapter." },
+        "verse": { "type": "integer", "minimum": 0, "description": "Verse number, from 1, with no gaps inside a chapter. Verse 0 is a psalm's title: show it above verse 1 without a number." },
         "text": {
           "type": "string",
-          "description": "The English text of the verse. An empty string for the 15 references listed in emptyReferences; keep the number and show nothing."
+          "description": "The English text of the verse. An empty string for the references listed in emptyReferences; keep the number and show nothing."
         }
       }
     }

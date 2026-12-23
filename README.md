@@ -30,7 +30,7 @@ Also here: a [guide for AI tools](llms.txt), [rules for coding agents](AGENTS.md
 | --- | --- |
 | Name | Roots Bible |
 | Language | English, present day |
-| Scope | Whole Bible. 66 books, 1,189 chapters, 31,170 verse references |
+| Scope | Whole Bible. 66 books, 1,189 chapters, 31,102 verses |
 | Translated from | Hebrew and Aramaic of the Leningrad Codex (Old Testament) and the SBL Greek New Testament |
 | Licence | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/), English translation text |
 | Cost | Free |
@@ -154,27 +154,30 @@ Each record has four fields.
 | --- | --- | --- |
 | `book` | string | Three-character USFM book code, such as `GEN`, `PSA`, `JHN`, `REV` |
 | `chapter` | integer | Chapter number, from 1 |
-| `verse` | integer | Verse number, from 1, with no gaps inside a chapter |
-| `text` | string | The English text. Empty for the 15 references listed in `emptyReferences` |
+| `verse` | integer | Verse number, from 1, with no gaps inside a chapter. Verse `0` is a psalm's title |
+| `text` | string | The English text. Empty for the 16 references listed in `emptyReferences` |
 
 Book, chapter and verse together are the key. Records are in reading order. Files are UTF-8.
 
 ### Check your import
 
-Roots uses Hebrew Old Testament and Greek New Testament numbering. Check the mapping before aligning passages with another edition.
+From edition 2026.12.2 Roots is numbered as English Bibles are (the King James versification), so `PSA 51:1`, `JOL 2:28` and `MAL 4:5` are where a reader expects them. A psalm's title is verse `0` of its psalm: show it above verse 1 without a number. Earlier editions used the Hebrew and Greek numbering; [numbering.json](numbering.json) lists every reference that moved.
 
 | Reference | Expected result |
 | --- | --- |
 | GEN 1:1 | `In the beginning God created the heavens and the earth.` |
-| PSA 3:1 | The psalm heading has its own verse number |
+| PSA 3:0 | The psalm's title. `PSA 3:1` begins `O LORD, how many my foes have become!` |
+| JOL 2:28 | Begins `And afterward I will pour out my Spirit on all flesh` |
 | MAT 17:21 | The text is empty. Verse 22 keeps its number |
 | JHN 3:16 | The JSON and SQLite lookups return identical text |
 
-There are 1,189 chapters and 31,170 references. The 15 entries in `emptyReferences` are intentionally blank. Skip them in reading view without renumbering.
+There are 1,189 chapters and 31,218 records: 31,102 numbered verses and 116 psalm titles. The 16 entries in `emptyReferences` are intentionally blank. Skip them in reading view without renumbering.
 
 ### Editions and tags
 
-The text is edition **2026.12.1**. Tag `v2026.12.1` is the first release. Tag `v2026.12.1-3` is the same text with the chapter files, index, schema and examples added. A published tag never changes.
+Edition **2026.12.2** changes the numbering and no wording. It is a breaking change to references: 2,095 verses of 2026.12.1 have a different address, all listed in [numbering.json](numbering.json) and described in [CHANGELOG.md](CHANGELOG.md). It is not tagged yet, so the pinned addresses on this page still serve 2026.12.1, which keeps working unchanged.
+
+The released text is edition **2026.12.1**. Tag `v2026.12.1` is the first release. Tag `v2026.12.1-3` is the same text with the chapter files, index, schema and examples added. A published tag never changes.
 
 ## For your AI coding assistant
 

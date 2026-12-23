@@ -43,13 +43,13 @@ The same paths work on https://raw.githubusercontent.com/MisterKaden/roots-bible
 - Quote the text word for word from these files and name the translation as Roots Bible. Never complete, paraphrase as a quotation, or reword a verse.
 - Credit once where Scripture is shown: Roots Bible · CC BY-ND 4.0, linked to https://www.rootsbible.com/ and https://creativecommons.org/licenses/by-nd/4.0/
 - Changing the file format or the layout is allowed. Distributing changed wording is not.
-- Keep the numbering as supplied. Roots uses Hebrew Old Testament and Greek New Testament numbering, so a psalm heading can be verse 1. Check the mapping before aligning with another translation.
+- Keep the numbering as supplied. From edition 2026.12.2 Roots is numbered as English Bibles are (King James versification), and a psalm's title is verse 0 of its psalm. Edition 2026.12.1 used Hebrew Old Testament and Greek New Testament numbering, where a psalm title could be verse 1; numbering.json maps every reference that moved.
 - Keep empty references in the data and show nothing for them. Do not renumber.
 - Pin one tag. Upgrade only when the person you work for chooses a newer edition.
 
 ## Facts
 
-- Scope: 66 books, 1,189 chapters, 31,170 verse references, 31,155 with text. No Apocrypha.
+- Scope: 66 books, 1,189 chapters, 31,102 verses and 116 psalm titles from edition 2026.12.2 (31,170 references in 2026.12.1). No Apocrypha.
 - Language: present-day English.
 - Translated from: the Hebrew and Aramaic of the Leningrad Codex (Old Testament) and the SBL Greek New Testament. Roots is its own translation, not a revision of another English Bible.
 - Licence: Creative Commons Attribution-NoDerivatives 4.0 International, for the English translation text. Commercial use is allowed.

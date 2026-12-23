@@ -26,15 +26,15 @@ You are adding Roots Bible to an app, a website or another project. This file is
 2. Copy the files into the project, or fetch them from the pinned address. Check the book hashes against `manifest.json`. `python3 scripts/build.py --check` does this for a full copy.
 3. Key every record by `(book, chapter, verse)`. Keep the order of the files.
 4. Store and show `text` exactly as supplied, including punctuation and capitals such as `LORD`.
-5. Keep the 15 empty references. Show nothing for them and do not renumber.
+5. Keep the empty references (15 in edition 2026.12.1, 16 from 2026.12.2). Show nothing for them and do not renumber.
 6. Add the credit and the edition where the project lists its sources: `Roots Bible · CC BY-ND 4.0 · 2026.12.1`, linked to https://www.rootsbible.com/ and https://creativecommons.org/licenses/by-nd/4.0/. Keep `LICENSE.md` with the copy.
-7. Test these four: GEN 1:1 reads `In the beginning God created the heavens and the earth.` PSA 3:1 begins with the psalm heading. MAT 17:21 is empty and verse 22 keeps its number. JHN 3:16 is the same in every format.
+7. Test these four: GEN 1:1 reads `In the beginning God created the heavens and the earth.` From edition 2026.12.2, PSA 3:0 is the psalm's title and PSA 3:1 begins `O LORD, how many my foes have become!` (in 2026.12.1 the title is PSA 3:1). MAT 17:21 is empty and verse 22 keeps its number. JHN 3:16 is the same in every format.
 
 ## Never
 
 - Never generate, complete, correct or reword a verse. If the text looks wrong, report it at https://www.rootsbible.com/contribute#suggest.
 - Never mix generated text or study notes into the Scripture text. Keep them visibly apart.
-- Never align verse numbers with another translation without checking. Roots uses Hebrew Old Testament and Greek New Testament numbering.
+- Never align verse numbers with another translation without checking the edition. From 2026.12.2 Roots uses English numbering with psalm titles as verse 0; 2026.12.1 uses Hebrew Old Testament and Greek New Testament numbering. `numbering.json` maps one to the other.
 - Never upgrade the edition on your own. The person you work for chooses when.
 
 ## Changing this repository

@@ -1,7 +1,7 @@
 {
   "title": "Roots Bible",
   "language": "en",
-  "edition": "2026.12.1",
+  "edition": "2026.12.2",
   "status": "AI-drafted, awaiting qualified language and editorial review",
   "source": "https://www.rootsbible.com/",
   "schema": 1,
@@ -11,11 +11,12 @@
     "verse",
     "text"
   ],
-  "numbering": "Roots (Hebrew OT, Greek NT)",
+  "numbering": "English (King James versification); a psalm’s title is verse 0",
   "chapters": 1189,
-  "references": 31170,
-  "nonempty": 31155,
+  "references": 31218,
+  "nonempty": 31202,
   "emptyReferences": [
+    "NEH.7.68",
     "MAT.17.21",
     "MAT.18.11",
     "MAT.23.14",
@@ -39,7 +40,7 @@
       "chapters": 50,
       "references": 1533,
       "file": "books/GEN.json",
-      "sha256": "cbb1bb1805da3e7e59cde95eb09a06bd8e94b6d068b801b06e3b924e172bb582"
+      "sha256": "8d4af3f97522e830b4009e497bad27357245650c102d7194b76b81d923448e12"
     },
     {
       "id": "EXO",
@@ -47,7 +48,7 @@
       "chapters": 40,
       "references": 1213,
       "file": "books/EXO.json",
-      "sha256": "000995cce3df3eec17325da16861e616b43b8b8c76c3db1db1fd32b40beac67f"
+      "sha256": "f2bc9673370593b70d92b8e037e8236722f870c36533c3de6694aef836a623e9"
     },
     {
       "id": "LEV",
@@ -55,15 +56,15 @@
       "chapters": 27,
       "references": 859,
       "file": "books/LEV.json",
-      "sha256": "62b67ea24872894cb10ba23f200a21165e8b9ac8a0b9da4009c2670ed3bb4a44"
+      "sha256": "9f2ec425d812919dc90654987c485eb56b50ac60e8af0f59c142de12274bd3be"
     },
     {
       "id": "NUM",
       "name": "Numbers",
       "chapters": 36,
-      "references": 1289,
+      "references": 1288,
       "file": "books/NUM.json",
-      "sha256": "f53dab87dcfe751ac6156e391c896451c04736b79a6ca342dd0233e4338db8a8"
+      "sha256": "8c10b0a644c1d117d346cfda77c224d4bfb7ef46b9f03f27ae22b09ef6e49260"
     },
     {
       "id": "DEU",
@@ -71,7 +72,7 @@
       "chapters": 34,
       "references": 959,
       "file": "books/DEU.json",
-      "sha256": "002c4e45015f24543fd5ab84865517e5be3088847d78d8b0995932412ee7c4ec"
+      "sha256": "38d24f2c12e46c2538fb52d8da84a089cce733a4564f6a1574f495d52c4e99af"
     },
     {
       "id": "JOS",
@@ -101,9 +102,9 @@
       "id": "1SA",
       "name": "1 Samuel",
       "chapters": 31,
-      "references": 811,
+      "references": 810,
       "file": "books/1SA.json",
-      "sha256": "2cae5dd3af1e33affb9d9d0dbb56255f4c75bcb398df9b3f07669b38d154c110"
+      "sha256": "9b8c213912fd087aab75eff9e556cc12aa6260a364112fd8f036da7fff6d726f"
     },
     {
       "id": "2SA",
@@ -111,15 +112,15 @@
       "chapters": 24,
       "references": 695,
       "file": "books/2SA.json",
-      "sha256": "453ad69844419018513378bd45955515dea84d7e66bd43138cae757fa61f3dcd"
+      "sha256": "21f17f0ef9743a96c1bffb3a9fe6375cbfabfca66cbffaf05d36ab33c6f6c092"
     },
     {
       "id": "1KI",
       "name": "1 Kings",
       "chapters": 22,
-      "references": 817,
+      "references": 816,
       "file": "books/1KI.json",
-      "sha256": "644024a3bca1f34eed4eeaf90a5fc6321f05050a86eb0b56981b4651812ae27a"
+      "sha256": "724b88969768e236f13bc1b51211bfd5478935b6cefc338e22f522770304bf25"
     },
     {
       "id": "2KI",
@@ -127,15 +128,15 @@
       "chapters": 25,
       "references": 719,
       "file": "books/2KI.json",
-      "sha256": "6247395a4989bfb655a870dfb0e55b45d72144eda9990cd47520059b9f9bb160"
+      "sha256": "b58d2245dd62f18f3167d8918edc8be82987ab4eefc990af4ee3dab484b1b40b"
     },
     {
       "id": "1CH",
       "name": "1 Chronicles",
       "chapters": 29,
-      "references": 943,
+      "references": 942,
       "file": "books/1CH.json",
-      "sha256": "c943c3a2d58e2ef6ab61d3c7e65b92220b17bdaaf8b6305d44daea395fccced8"
+      "sha256": "26579caa901a3e7c7c1c1ab1f2a162c7778a196e264a88c20e274defef3e308b"
     },
     {
       "id": "2CH",
@@ -143,7 +144,7 @@
       "chapters": 36,
       "references": 822,
       "file": "books/2CH.json",
-      "sha256": "200d5fd64935b370ba9eee9cf955b5ec118f3c5d1885a5b9a2d03d7f77467b37"
+      "sha256": "52e9bae98adfc124e91d5783d66470e27369380a5644f3c72b1d5cd3d3bfc3bb"
     },
     {
       "id": "EZR",
@@ -157,9 +158,9 @@
       "id": "NEH",
       "name": "Nehemiah",
       "chapters": 13,
-      "references": 405,
+      "references": 406,
       "file": "books/NEH.json",
-      "sha256": "3a25050aecf869807b05b039cf8b83a1cff031d23268f312285eb8655928e682"
+      "sha256": "461c3659e1c5da3db12e035ee90dd819a8be7e7b0276b7ccf06b76c45364214b"
     },
     {
       "id": "EST",
@@ -175,15 +176,15 @@
       "chapters": 42,
       "references": 1070,
       "file": "books/JOB.json",
-      "sha256": "af8ee1882578e45a71cd5a0f355715b1a2492d7b32adaf5db8f30958af0a7043"
+      "sha256": "66dac59c4775be606e938905c885fbf151e598c061be1c453c51f82fa3247d76"
     },
     {
       "id": "PSA",
       "name": "Psalms",
       "chapters": 150,
-      "references": 2527,
+      "references": 2577,
       "file": "books/PSA.json",
-      "sha256": "5750fc4cc27907d7ad7b5bcc69907d73a1ee880b56aa707b0fc1e432710834eb"
+      "sha256": "756ddf4fc97d666323bb1704acb9fe2e3f3d66c727c11bc82b7930c203afd486"
     },
     {
       "id": "PRO",
@@ -199,7 +200,7 @@
       "chapters": 12,
       "references": 222,
       "file": "books/ECC.json",
-      "sha256": "5004c0a718ed76131b59c1f22836a3b443788d94b03dd78a468c77705d41f012"
+      "sha256": "804b08af948cd9c620a17625ffd4b3cfbe09ffebda38127eea25993c065b7ec0"
     },
     {
       "id": "SNG",
@@ -207,15 +208,15 @@
       "chapters": 8,
       "references": 117,
       "file": "books/SNG.json",
-      "sha256": "878dc6d8e7834c92e1c71ac4280ef4ea9f4ddae02b1c74ee3b9154e6d8bedfbd"
+      "sha256": "5b0f404bb71a09294f3d45b89ba37ba81573056322ab575c12d3cf2285be6671"
     },
     {
       "id": "ISA",
       "name": "Isaiah",
       "chapters": 66,
-      "references": 1291,
+      "references": 1292,
       "file": "books/ISA.json",
-      "sha256": "a14ef96899bfa3efb1f9a8fcd1d1646c28abfd668a6f0253d89b56f4023c7fe7"
+      "sha256": "8548cabc874f50e154e10b1e9c9953fddfd46f09effb3e14f9872b78cba99cee"
     },
     {
       "id": "JER",
@@ -223,7 +224,7 @@
       "chapters": 52,
       "references": 1364,
       "file": "books/JER.json",
-      "sha256": "9558064fb4da68a5f0e44498178ddf7b0c8fb1465c2a396e625ec686af50dc31"
+      "sha256": "11c9719a9c2df84c6f20b13b561e9a388e9a2430d4c19445b429d5b9e980de0f"
     },
     {
       "id": "LAM",
@@ -239,7 +240,7 @@
       "chapters": 48,
       "references": 1273,
       "file": "books/EZK.json",
-      "sha256": "4b333c71fc805eb6412a238341fa2bb51c61626b7606018163996aab5de97915"
+      "sha256": "145bda9899aadcea71f9449811b979b2504987bbf597bab261a63d6e6421786c"
     },
     {
       "id": "DAN",
@@ -247,7 +248,7 @@
       "chapters": 12,
       "references": 357,
       "file": "books/DAN.json",
-      "sha256": "257dd480c70d9da8db516f0b8f2f65415c9d96d11f2a86ec7a6ee18b26ea2c01"
+      "sha256": "bb4336f4a9854f472ee7568631ca8c555843066521dac447c633bcef43331c33"
     },
     {
       "id": "HOS",
@@ -255,15 +256,15 @@
       "chapters": 14,
       "references": 197,
       "file": "books/HOS.json",
-      "sha256": "38e1f0938678cb46502e78011e9b93dd9ed6b070228c428e28bf482d13285b7a"
+      "sha256": "6095914f9f94cb1600f9dfa3520923f0cacb5a3c975b9713b90166fec7422b3d"
     },
     {
       "id": "JOL",
       "name": "Joel",
-      "chapters": 4,
+      "chapters": 3,
       "references": 73,
       "file": "books/JOL.json",
-      "sha256": "c12558837a5e54141e2204b7fdc101d343b9036057de9865578f0eee4d26605f"
+      "sha256": "df4f16185fd156fe57ecf1b76803b953a4e708a8e83aaea75177f51350c56d4c"
     },
     {
       "id": "AMO",
@@ -287,7 +288,7 @@
       "chapters": 4,
       "references": 48,
       "file": "books/JON.json",
-      "sha256": "c757765c4d838fd96552d53a75c6fd6188ef597dc73d694c3c7b4532d46fed9a"
+      "sha256": "b1431302b18e3e683aea5d759b706e4b06e147cb12be69bc1dec2a0dd0e46e80"
     },
     {
       "id": "MIC",
@@ -295,7 +296,7 @@
       "chapters": 7,
       "references": 105,
       "file": "books/MIC.json",
-      "sha256": "09d21d13ad697ec7871baa4abca3e7ae4b313b4d2c9e2884dfbc479bbe82c892"
+      "sha256": "71b32fa057314c18363ee03333981ea89dec28968c3000228407364bb3da9fb1"
     },
     {
       "id": "NAM",
@@ -303,7 +304,7 @@
       "chapters": 3,
       "references": 47,
       "file": "books/NAM.json",
-      "sha256": "82e23f7bf3ea66f4fc8983f9e815247871b5f20f115e88a7330de6d154229671"
+      "sha256": "2db6d72d8763d45134652e741a0373eb22a25aac298f11443a439e3b5e55b307"
     },
     {
       "id": "HAB",
@@ -335,15 +336,15 @@
       "chapters": 14,
       "references": 211,
       "file": "books/ZEC.json",
-      "sha256": "04bbd513da5e1e19a86d3282f044aa6cf0ea1a82064a5022a04f4b49275be3ca"
+      "sha256": "cd1c711f67037fd9b199e42f48ac4da329e077f07c1d3f22a80ea29b43fc0946"
     },
     {
       "id": "MAL",
       "name": "Malachi",
-      "chapters": 3,
+      "chapters": 4,
       "references": 55,
       "file": "books/MAL.json",
-      "sha256": "21c32c568c8c7a7babb78f75cc990082d786fcdc058af4a72b3b315536e8c79b"
+      "sha256": "4fabe89a5f8a3b66bd904b6f8dd26f9ab0f73d64f29061ef71931bbc9ad62f40"
     },
     {
       "id": "MAT",
@@ -381,9 +382,9 @@
       "id": "ACT",
       "name": "Acts",
       "chapters": 28,
-      "references": 1006,
+      "references": 1007,
       "file": "books/ACT.json",
-      "sha256": "3bc74dc93b57070750787a212e0f1854208007e0f27c5b723af87e08660bab9d"
+      "sha256": "81bd2e502e534da76f35f728d7c7718e88f5abf252ca8a0b6129738818146da3"
     },
     {
       "id": "ROM",
@@ -405,9 +406,9 @@
       "id": "2CO",
       "name": "2 Corinthians",
       "chapters": 13,
-      "references": 256,
+      "references": 257,
       "file": "books/2CO.json",
-      "sha256": "b223abe03760e7b615276c8b1e55284bf6f96cefac948754d360b9de66adcabd"
+      "sha256": "648525edad71d36b1a0eb11b81af0cd04400e7ecc352798ebfc7fdfc68511cc4"
     },
     {
       "id": "GAL",
@@ -541,9 +542,9 @@
       "id": "3JN",
       "name": "3 John",
       "chapters": 1,
-      "references": 15,
+      "references": 14,
       "file": "books/3JN.json",
-      "sha256": "37aa81572470c366a55c2f6b1bac72df09fc6dec27da5841ef2421be372627ae"
+      "sha256": "be0a6794d28a3ed7cc9b2041e4f0eafebb01bc8862cfcbaa323f41db35c7a778"
     },
     {
       "id": "JUD",
@@ -557,13 +558,13 @@
       "id": "REV",
       "name": "Revelation",
       "chapters": 22,
-      "references": 405,
+      "references": 404,
       "file": "books/REV.json",
-      "sha256": "dc46110e243941e672fe38fb335300cff096b73b143a2df69ef79c2f338d9f87"
+      "sha256": "324661e501d3b03da2ae9f24d1179e3993ff303dc8248403b1d7a1c088c2676c"
     }
   ],
   "license": "CC-BY-ND-4.0",
   "licenseFile": "LICENSE.md",
   "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
-  "download": "https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.1/roots-bible-2026.12.1.zip"
+  "download": "https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2/roots-bible-2026.12.2.zip"
 }

@@ -1,6 +1,6 @@
 # Examples
 
-Working code for Roots Bible. Every file was run against edition 2026.12.1. None needs a package installed.
+Working code for Roots Bible. The Python and JavaScript files were run against edition 2026.12.2; the others against 2026.12.1. None needs a package installed.
 
 | File | What it shows |
 | --- | --- |
