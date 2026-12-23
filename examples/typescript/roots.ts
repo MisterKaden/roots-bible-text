@@ -8,7 +8,7 @@ export interface Verse {
   book: string;
   /** Chapter number, from 1. */
   chapter: number;
-  /** Verse number, from 1, with no gaps inside a chapter. */
+  /** Verse number, from 1, with no gaps inside a chapter. Verse 0 is a psalm's title. */
   verse: number;
   /** The English text. Empty for the references in `Index.emptyReferences`. */
   text: string;
@@ -43,7 +43,7 @@ export interface Index {
 }
 
 /** Pinned to one edition, so the text never changes under you. */
-export const CDN = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.1-3";
+export const CDN = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2";
 
 async function read<T>(path: string, base: string = CDN): Promise<T> {
   const response = await fetch(`${base}/${path}`);

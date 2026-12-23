@@ -24,7 +24,8 @@ def chunks(root, max_chars=1200):
             group, size = [], 0
             for verse in verses + [None]:
                 if group and (verse is None or size + len(verse["text"]) > max_chars):
-                    first, last = group[0]["verse"], group[-1]["verse"]
+                    # Verse 0 is a psalm's title: it travels with verse 1 and is labelled as the title.
+                    first, last = max(group[0]["verse"], 1), max(group[-1]["verse"], 1)
                     span = str(first) if first == last else f"{first}-{last}"
                     yield {
                         "id": f"{book['id']}.{chapter}.{first}-{last}",
@@ -37,7 +38,7 @@ def chunks(root, max_chars=1200):
                         "edition": index["edition"],
                         "license": index["license"],
                         # Verse numbers stay in the text so a quotation can be cited exactly.
-                        "text": " ".join(f"[{v['verse']}] {v['text']}" for v in group),
+                        "text": " ".join(f"[{v['verse'] or 'title'}] {v['text']}" for v in group),
                     }
                     group, size = [], 0
                 if verse is not None:
