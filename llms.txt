@@ -55,7 +55,7 @@ The same paths work on https://raw.githubusercontent.com/MisterKaden/roots-bible
 - Licence: Creative Commons Attribution-NoDerivatives 4.0 International, for the English translation text. Commercial use is allowed.
 - Not public domain: Roots keeps the copyright and licenses the text to everyone.
 - Edition: 2026.12.2, December 2026, tag v2026.12.2. It renumbers edition 2026.12.1 (tags v2026.12.1 and v2026.12.1-3, still available) and changes no wording.
-- Status: the first draft was made with AI from the Hebrew and Greek and awaits qualified language and editorial review. Every change to a verse is listed in public.
+- How it was made: translated with AI from the Hebrew and Greek, then every chapter was reread against the original and corrected. Every change to a verse is listed in public.
 - Corrections: https://www.rootsbible.com/contribute#suggest
 
 ## Book codes

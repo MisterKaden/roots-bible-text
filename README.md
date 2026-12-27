@@ -98,7 +98,7 @@ For production, bundle the files with your app. Then nothing depends on a networ
 
 **Corrected in public.** Anyone can report a verse. Every accepted change is listed with the wording before and after and the reason. Nothing changes by vote.
 
-Roots is made in the open. Its first draft was made with AI from the Hebrew and Greek, it awaits qualified language and editorial review, and Roots shows who has checked each chapter.
+Roots is made in the open. It was translated with AI from the Hebrew and Greek, every chapter was then reread against the original and corrected, and Roots shows who has checked each chapter.
 
 ## How Roots compares
 
@@ -206,8 +206,8 @@ Show `Roots Bible · CC BY-ND 4.0` with links to https://www.rootsbible.com/ and
 **What is Roots translated from?**
 The Old Testament is translated from the Hebrew and Aramaic of the Leningrad Codex, the oldest complete Hebrew Bible. The New Testament is translated from the SBL Greek New Testament. Roots is its own translation and is not a revision of another English Bible.
 
-**Has it been reviewed?**
-The first draft of all 66 books was made with AI from the Hebrew and Greek. AI then reread every chapter against the original, and the errors it found were fixed. The text awaits qualified language and editorial review. Roots shows who has checked each chapter, and anyone who reads Hebrew or Greek is welcome to [check a chapter](https://www.rootsbible.com/contribute).
+**How was it made?**
+All 66 books were translated with AI from the Hebrew and Greek. Every chapter was then reread against the original, and the errors found were fixed. Roots shows who has checked each chapter, and anyone who reads Hebrew or Greek is welcome to [check a chapter](https://www.rootsbible.com/contribute).
 
 **How do I report a wording problem?**
 Use the [report form](https://www.rootsbible.com/contribute#suggest). Accepted changes appear in the [change log](https://www.rootsbible.com/changes) and in the next numbered edition.

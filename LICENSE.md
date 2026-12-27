@@ -10,7 +10,7 @@ Suggested credit for the unchanged translation
 
 ## Scope
 
-This grant excludes study notes, word studies, editorial decisions, proof, evidence, research, software, artwork and branding. Roots reserves its rights in those materials. Third-party material retains its own terms. Earlier permissions remain valid for material already licensed under them. Nothing here limits legal exceptions.
+This grant excludes study notes, word studies, the Roots Chronicle (story arcs, story titles, summaries and verse ranges), editorial decisions, proof, evidence, research, software, artwork and branding. Roots reserves its rights in those materials. Third-party material retains its own terms. Earlier permissions remain valid for material already licensed under them. Nothing here limits legal exceptions.
 
 ## Source credits
 
