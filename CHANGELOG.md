@@ -17,7 +17,9 @@ Roots is now numbered as English Bibles are (the King James versification). Edit
 
 In `index.json`, `verses` is the last verse number of each chapter, and Psalms has `titles`, the chapters that open with a verse 0.
 
-Tag `v2026.12.2-2` is the same text and numbering with updated guides. Tag `v2026.12.2` is unchanged and keeps working.
+Tag `v2026.12.2-3` is the same text and numbering with USFM added: one USFM 3.0 file per book in [usfm/](usfm/), and all 66 in `roots-bible-2026.12.2-usfm.zip`. No wording changed.
+
+Tag `v2026.12.2-2` is the same text and numbering with updated guides. Tags `v2026.12.2` and `v2026.12.2-2` are unchanged and keep working.
 
 ## 2026.12.1
 
