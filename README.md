@@ -14,13 +14,14 @@ Every address below is public and pinned to one edition, so the text never chang
 
 | You need | Take | Address |
 | --- | --- | --- |
-| One chapter | [chapters/JHN/3.json](chapters/JHN/3.json), a few kilobytes | `https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-2/chapters/JHN/3.json` |
-| One book | [books/JHN.json](books/JHN.json) | `https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-2/books/JHN.json` |
-| Book names, order and verse counts | [index.json](index.json) | `https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-2/index.json` |
-| The whole Bible in one file | `roots.jsonl`, one verse per line | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-2/roots.jsonl` |
-| A database | `roots.sqlite`, indexed by book, chapter and verse | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-2/roots.sqlite` |
-| Plain text | `roots.txt`, one verse per line | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-2/roots.txt` |
-| Everything, to bundle offline | The ZIP download | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-2/roots-bible-2026.12.2.zip` |
+| One chapter | [chapters/JHN/3.json](chapters/JHN/3.json), a few kilobytes | `https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-3/chapters/JHN/3.json` |
+| One book | [books/JHN.json](books/JHN.json) | `https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-3/books/JHN.json` |
+| Book names, order and verse counts | [index.json](index.json) | `https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-3/index.json` |
+| The whole Bible in one file | `roots.jsonl`, one verse per line | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-3/roots.jsonl` |
+| A database | `roots.sqlite`, indexed by book, chapter and verse | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-3/roots.sqlite` |
+| Plain text | `roots.txt`, one verse per line | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-3/roots.txt` |
+| USFM, for Bible software | [usfm/44-JHN.usfm](usfm/44-JHN.usfm), one file per book, or all 66 in `roots-bible-2026.12.2-usfm.zip` | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-3/roots-bible-2026.12.2-usfm.zip` |
+| Everything, to bundle offline | The ZIP download | `https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-3/roots-bible-2026.12.2.zip` |
 
 Also here: a [guide for AI tools](llms.txt), [rules for coding agents](AGENTS.md), [JSON Schema](schema/), [working code](examples/) in Python, JavaScript, TypeScript, Swift and SQL, and the [licence and credits](LICENSE.md).
 
@@ -37,7 +38,7 @@ Also here: a [guide for AI tools](llms.txt), [rules for coding agents](AGENTS.md
 | Commercial use | Allowed, including paid apps and printed books |
 | Verse limit | None. Quote one verse or ship the whole Bible |
 | Permission or API key | None needed |
-| Formats | JSON by chapter and by book, SQLite, JSON Lines, plain text, with SHA-256 checksums |
+| Formats | JSON by chapter and by book, SQLite, JSON Lines, plain text and USFM, with SHA-256 checksums |
 | Book codes | The standard three-character USFM codes, `GEN` to `REV` |
 | Works offline | Yes. Bundle the files in your app |
 | Current edition | 2026.12.2, December 2026 |
@@ -49,7 +50,7 @@ Also here: a [guide for AI tools](llms.txt), [rules for coding agents](AGENTS.md
 ### JavaScript, in a browser or Node
 
 ```js
-const base = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-2";
+const base = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-3";
 const chapter = await (await fetch(`${base}/chapters/JHN/3.json`)).json();
 console.log(chapter.find(v => v.verse === 16).text);
 ```
@@ -59,7 +60,7 @@ console.log(chapter.find(v => v.verse === 16).text);
 ```python
 import json, urllib.request
 
-base = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-2"
+base = "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-3"
 chapter = json.load(urllib.request.urlopen(f"{base}/chapters/JHN/3.json"))
 print(next(v["text"] for v in chapter if v["verse"] == 16))
 ```
@@ -73,7 +74,7 @@ SELECT text FROM verses WHERE book = 'JHN' AND chapter = 3 AND verse = 16;
 ### Command line
 
 ```bash
-curl -s https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-2/chapters/PSA/23.json
+curl -s https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-3/chapters/PSA/23.json
 ```
 
 The [examples](examples/) folder has more: a small library that reads references such as `John 3:16-18`, TypeScript types, a Swift model, full-text search in SQLite, passages prepared for AI retrieval, and a Bible reader in one HTML file. Every example was run against this edition.
@@ -143,6 +144,7 @@ Every use needs the credit and a link to the licence. The [legal code](https://c
 | [schema/](schema/) | JSON Schema for the verse records and the index |
 | [examples/](examples/) | Working code |
 | [scripts/build.py](scripts/build.py) | `python3 scripts/build.py --check` verifies every file against the manifest |
+| [usfm/](usfm/) | The same text as USFM 3.0, one file per book. `python3 scripts/usfm.py --check` verifies it against the book files |
 | `roots.sqlite` in the release | Tables `verses(book, chapter, verse, text)` and `books(position, id, name)` |
 | `roots.jsonl` in the release | One verse record per line |
 | `roots.txt` in the release | The English text alone, one nonempty verse per line |
@@ -175,7 +177,7 @@ There are 1,189 chapters and 31,218 records: 31,102 numbered verses and 116 psal
 
 ### Editions and tags
 
-The text is edition **2026.12.2**, tag `v2026.12.2-2` (tag `v2026.12.2` is the same text). It changes the numbering of edition 2026.12.1 and no wording: 2,095 verses have a different address, all listed in [numbering.json](numbering.json) and described in [CHANGELOG.md](CHANGELOG.md). Tags `v2026.12.1` and `v2026.12.1-3` hold the earlier edition and keep working. A published tag never changes.
+The text is edition **2026.12.2**, tag `v2026.12.2-3` (tags `v2026.12.2` and `v2026.12.2-2` are the same text). It changes the numbering of edition 2026.12.1 and no wording: 2,095 verses have a different address, all listed in [numbering.json](numbering.json) and described in [CHANGELOG.md](CHANGELOG.md). Tags `v2026.12.1` and `v2026.12.1-3` hold the earlier edition and keep working. A published tag never changes.
 
 ## For your AI coding assistant
 

@@ -7,7 +7,8 @@ You are adding Roots Bible to an app, a website or another project. This file is
 - `chapters/{BOOK}/{chapter}.json` and `books/{BOOK}.json`: JSON arrays of `{"book","chapter","verse","text"}` in reading order.
 - `index.json`: the 66 books in order with `id`, `name`, `testament`, `chapters` and `verses` (verses per chapter). Build navigation from this without opening a book.
 - `manifest.json`: the edition and the SHA-256 hash of every book file.
-- `roots.sqlite`, `roots.jsonl` and `roots.txt` in the [release](https://github.com/MisterKaden/roots-bible-text/releases/tag/v2026.12.2-2).
+- `roots.sqlite`, `roots.jsonl` and `roots.txt` in the [release](https://github.com/MisterKaden/roots-bible-text/releases/tag/v2026.12.2-3).
+- `usfm/{NN}-{BOOK}.usfm`: the same text as USFM 3.0, one file per book, for Bible software that imports USFM.
 - `schema/` for validation and `examples/` for working code in Python, JavaScript, TypeScript, Swift and SQL.
 
 ## Choose a format
@@ -18,11 +19,12 @@ You are adding Roots Bible to an app, a website or another project. This file is
 | iOS, Android or desktop app | Bundle `roots.sqlite`, or the `books/` folder |
 | Server or script | `roots.sqlite`, or `roots.jsonl` loaded into your own store |
 | Search, embeddings or retrieval | `examples/python/rag_chunks.py` writes citable passages |
+| Bible software that imports USFM | The `usfm/` folder, or `roots-bible-2026.12.2-usfm.zip` from the release |
 | An assistant with a fetch tool | Read one chapter file per passage. It is a few kilobytes |
 
 ## Steps
 
-1. Pin one tag, such as `v2026.12.2-2`. Do not read from `main` in production.
+1. Pin one tag, such as `v2026.12.2-3`. Do not read from `main` in production.
 2. Copy the files into the project, or fetch them from the pinned address. Check the book hashes against `manifest.json`. `python3 scripts/build.py --check` does this for a full copy.
 3. Key every record by `(book, chapter, verse)`. Keep the order of the files.
 4. Store and show `text` exactly as supplied, including punctuation and capitals such as `LORD`.
