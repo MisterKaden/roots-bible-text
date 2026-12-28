@@ -17,6 +17,8 @@ Roots is now numbered as English Bibles are (the King James versification). Edit
 
 In `index.json`, `verses` is the last verse number of each chapter, and Psalms has `titles`, the chapters that open with a verse 0.
 
+Tag `v2026.12.2-2` is the same text and numbering with updated guides. Tag `v2026.12.2` is unchanged and keeps working.
+
 ## 2026.12.1
 
 The first edition. Tag `v2026.12.1-3` is the same text with the chapter files, index, schema and examples added.
