@@ -229,7 +229,13 @@ No. This edition has the 66 books of the Protestant canon.
 
 ## Developer packages
 
-Use the GitHub downloads above today. To build a self-contained npm tarball and Python wheel for a local registry or application, run:
+Install the data directly into a JavaScript project from GitHub, pinned to the verified package-manifest commit:
+
+```bash
+npm install github:MisterKaden/roots-bible-text#11d148daac79b57a06a84d11904ef88548f4d3eb
+```
+
+This is a GitHub-source install; there is not yet a package published on npm or PyPI. Use the GitHub downloads above, or build a self-contained npm tarball and Python wheel for a local registry or application:
 
 ```bash
 python3 scripts/package_data.py dist
