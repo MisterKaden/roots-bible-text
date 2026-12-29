@@ -1,0 +1,33 @@
+{
+  "name": "roots-bible-text",
+  "version": "2026.12.2",
+  "description": "Roots Bible, a modern English Bible translation from Hebrew, Aramaic and Greek. A Bible that shows its work.",
+  "license": "CC-BY-ND-4.0",
+  "homepage": "https://www.rootsbible.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MisterKaden/roots-bible-text.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MisterKaden/roots-bible-text/issues"
+  },
+  "keywords": [
+    "bible",
+    "scripture",
+    "bible-json",
+    "bible-data",
+    "english-bible",
+    "usfm",
+    "offline"
+  ],
+  "files": [
+    "index.json",
+    "manifest.json",
+    "numbering.json",
+    "translation.json",
+    "LICENSE.md",
+    "books",
+    "chapters",
+    "usfm"
+  ]
+}
