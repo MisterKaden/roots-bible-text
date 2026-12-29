@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "name": "Roots Bible",
+  "language": "en",
+  "languageName": "English",
+  "edition": "2026.12.2",
+  "releaseTag": "v2026.12.2-3",
+  "description": "A Bible that shows its work. Complete modern English Scripture from Hebrew, Aramaic and Greek, with word ranges, contextual meanings and key translation explanations available in the Roots reader.",
+  "publisher": "Winten Ai Inc.",
+  "website": "https://www.rootsbible.com/",
+  "repository": "https://github.com/MisterKaden/roots-bible-text",
+  "scope": {
+    "canon": "Protestant",
+    "books": 66,
+    "chapters": 1189,
+    "numberedVerses": 31102,
+    "records": 31218,
+    "psalmTitles": 116,
+    "emptyReferences": [
+      "NEH.7.68",
+      "MAT.17.21",
+      "MAT.18.11",
+      "MAT.23.14",
+      "MRK.7.16",
+      "MRK.9.44",
+      "MRK.9.46",
+      "MRK.11.26",
+      "MRK.15.28",
+      "LUK.17.36",
+      "LUK.23.17",
+      "JHN.5.4",
+      "ACT.8.37",
+      "ACT.15.34",
+      "ACT.24.7",
+      "ACT.28.29"
+    ]
+  },
+  "license": {
+    "id": "CC-BY-ND-4.0",
+    "url": "https://creativecommons.org/licenses/by-nd/4.0/",
+    "publicDomain": false,
+    "commercialUse": true,
+    "attribution": true,
+    "derivatives": false,
+    "copyleft": false,
+    "scope": "Published English Scripture text only",
+    "additionalRestrictionsProhibited": true,
+    "notice": "Keep licence and source credits; no distribution of adapted wording. Do not imply endorsement."
+  },
+  "credit": "Roots Bible · CC BY-ND 4.0 · 2026.12.2",
+  "sourceTexts": [
+    {
+      "name": "Westminster Leningrad Codex via Open Scriptures Hebrew Bible",
+      "url": "https://github.com/openscriptures/morphhb"
+    },
+    {
+      "name": "SBL Greek New Testament",
+      "url": "https://sblgnt.com/"
+    }
+  ],
+  "method": "https://www.rootsbible.com/how",
+  "sourceCredits": "https://www.rootsbible.com/licence",
+  "reviewStatus": "https://www.rootsbible.com/contributors",
+  "corrections": "https://www.rootsbible.com/changes",
+  "numbering": "English (King James versification); a psalm’s title is verse 0",
+  "recordFields": [
+    "book",
+    "chapter",
+    "verse",
+    "text"
+  ],
+  "integrityManifest": "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-3/manifest.json",
+  "downloads": {
+    "index": "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-3/index.json",
+    "chapterTemplate": "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-3/chapters/{BOOK}/{chapter}.json",
+    "bookTemplate": "https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-3/books/{BOOK}.json",
+    "sqlite": "https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-3/roots.sqlite",
+    "jsonl": "https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-3/roots.jsonl",
+    "plainText": "https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-3/roots.txt",
+    "usfm": "https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-3/roots-bible-2026.12.2-usfm.zip",
+    "zip": "https://github.com/MisterKaden/roots-bible-text/releases/download/v2026.12.2-3/roots-bible-2026.12.2.zip"
+  }
+}
