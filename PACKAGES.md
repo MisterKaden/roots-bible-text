@@ -10,7 +10,13 @@ The builder runs the repository and USFM validation first and checks every copie
 
 ## JavaScript / Node
 
-Install the locally built tarball:
+Install directly from the public GitHub repository, pinned to the package manifest commit (no npm registry account or Roots API key is needed):
+
+```bash
+npm install github:MisterKaden/roots-bible-text#11d148daac79b57a06a84d11904ef88548f4d3eb
+```
+
+This is a GitHub source installation, not a published npm registry package. Or install the locally built tarball:
 
 ```bash
 npm install ./dist/roots-bible-text-2026.12.2.tgz
