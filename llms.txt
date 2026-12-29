@@ -143,3 +143,9 @@ NEH 7:68, MAT 17:21, MAT 18:11, MAT 23:14, MRK 7:16, MRK 9:44, MRK 9:46, MRK 11:
 - [Licence and source credits](LICENSE.md)
 - [Roots for developers](https://www.rootsbible.com/developers)
 - [How Roots is made](https://www.rootsbible.com/how)
+
+## Developer package installation
+
+- JavaScript: `npm install github:MisterKaden/roots-bible-text#1ea5f2222a8c66e1b8b22ab4c41906bfd76ca26f`
+- Python: `python -m pip install 'roots-bible-text @ git+https://github.com/MisterKaden/roots-bible-text.git@1ea5f2222a8c66e1b8b22ab4c41906bfd76ca26f'`
+- Both are direct GitHub source installs, pinned to the data package commit, not registry publications. See https://github.com/MisterKaden/roots-bible-text/blob/main/PACKAGES.md. The package contains the unchanged Scripture text and licence, not proprietary study notes.
