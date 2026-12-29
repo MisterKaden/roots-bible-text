@@ -232,10 +232,16 @@ No. This edition has the 66 books of the Protestant canon.
 Install the data directly into a JavaScript project from GitHub, pinned to the verified package-manifest commit:
 
 ```bash
-npm install github:MisterKaden/roots-bible-text#11d148daac79b57a06a84d11904ef88548f4d3eb
+npm install github:MisterKaden/roots-bible-text#1ea5f2222a8c66e1b8b22ab4c41906bfd76ca26f
 ```
 
-This is a GitHub-source install; there is not yet a package published on npm or PyPI. Use the GitHub downloads above, or build a self-contained npm tarball and Python wheel for a local registry or application:
+Python developers can install from the same commit:
+
+```bash
+python -m pip install 'roots-bible-text @ git+https://github.com/MisterKaden/roots-bible-text.git@1ea5f2222a8c66e1b8b22ab4c41906bfd76ca26f'
+```
+
+Both are GitHub-source installs; there is not yet a package published on npm or PyPI. Use the GitHub downloads above, or build a self-contained npm tarball and Python wheel for a local registry or application:
 
 ```bash
 python3 scripts/package_data.py dist
