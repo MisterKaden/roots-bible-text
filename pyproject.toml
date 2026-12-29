@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roots-bible-text"
+version = "2026.12.2"
+description = "Roots Bible: a modern English Bible from Hebrew, Aramaic and Greek. A Bible that shows its work."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "CC-BY-ND-4.0"
+license-files = ["LICENSE.md"]
+keywords = ["bible", "scripture", "bible-json", "english-bible", "usfm", "offline"]
+
+[project.urls]
+Homepage = "https://www.rootsbible.com/developers"
+Repository = "https://github.com/MisterKaden/roots-bible-text"
+
+[tool.setuptools]
+packages = ["roots_bible_text", "roots_bible_text.data"]
+include-package-data = false
+
+[tool.setuptools.package-dir]
+roots_bible_text = "python/roots_bible_text"
+"roots_bible_text.data" = "."
+
+[tool.setuptools.package-data]
+"roots_bible_text.data" = [
+    "index.json", "manifest.json", "numbering.json", "translation.json", "LICENSE.md",
+    "books/*.json", "chapters/*/*.json", "usfm/*.usfm"
+]
