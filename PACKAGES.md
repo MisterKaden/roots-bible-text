@@ -13,7 +13,7 @@ The builder runs the repository and USFM validation first and checks every copie
 Install directly from the public GitHub repository, pinned to the package manifest commit (no npm registry account or Roots API key is needed):
 
 ```bash
-npm install github:MisterKaden/roots-bible-text#11d148daac79b57a06a84d11904ef88548f4d3eb
+npm install github:MisterKaden/roots-bible-text#1ea5f2222a8c66e1b8b22ab4c41906bfd76ca26f
 ```
 
 This is a GitHub source installation, not a published npm registry package. Or install the locally built tarball:
@@ -29,7 +29,13 @@ console.log(john3.find(row => row.verse === 16).text);
 
 ## Python
 
-Install the locally built wheel:
+Install directly from the public GitHub repository, pinned to the same data package commit:
+
+```bash
+python -m pip install 'roots-bible-text @ git+https://github.com/MisterKaden/roots-bible-text.git@1ea5f2222a8c66e1b8b22ab4c41906bfd76ca26f'
+```
+
+This is a GitHub source build, not a published PyPI package. It requires Git, Python and the declared Python build dependencies. Or install the locally built wheel:
 
 ```bash
 python -m pip install ./dist/roots_bible_text-2026.12.2-py3-none-any.whl
