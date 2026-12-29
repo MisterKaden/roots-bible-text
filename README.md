@@ -1,6 +1,16 @@
-# Roots Bible: a free modern English Bible for apps, websites and AI
+# Roots Bible: a free modern English Bible for developers
 
-Roots Bible is a new English translation of all 66 books, made from the Hebrew, Aramaic and Greek. The full text is free to use in any app, website, printed work or AI product, including commercial ones, under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/). There is no API key, no fee, no verse limit and no permission to request. Keep the wording as published and credit Roots.
+**A Bible that shows its work.** Roots Bible is a complete, present-day English translation of Scripture from the Hebrew, Aramaic and Greek. It preserves familiar biblical language wherever faithful to the original, while making the meaning clear.
+
+The English text is free to distribute unchanged in apps, websites, books and other products, including commercial ones, under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/). No licence fee, API key, or verse limit imposed by Roots. Credit Roots, retain the applicable notices and licence link, and preserve the published wording.
+
+## Why Roots is different
+
+The Old Testament uses the Westminster Leningrad Codex through Open Scriptures; the New Testament uses the SBL Greek New Testament, edited by Michael W. Holmes. The research draws on original-language word forms, grammar and lexical evidence, including STEPBible, MACULA Hebrew, SDBH and reference lexicons such as HALOT where relevant. Ancient witnesses help illuminate difficult readings where consulted.
+
+The Roots reader links the English to the underlying words, distinguishes a word's possible meanings from its meaning in the passage, and explains key translation decisions. For example, the Hebrew *ruach* can denote wind, breath or spirit; the reader can examine the context behind the selected sense. These resources inform the translation; their creators have not endorsed Roots.
+
+See [the translation method](https://www.rootsbible.com/how), [source credits](https://www.rootsbible.com/licence), [chapter contributors](https://www.rootsbible.com/contributors) and [public corrections](https://www.rootsbible.com/changes). Named independent review is recorded only where actually completed. The published Scripture text and the proprietary study materials are distinct.
 
 Every verse is one small record, the same in every file.
 
@@ -10,7 +20,7 @@ Every verse is one small record, the same in every file.
 
 ## Take what you need
 
-Every address below is public and pinned to one edition, so the text never changes under you.
+Every address below is public and pinned to one edition, so the text never changes under you. For catalogue ingestion, see [translation.json](translation.json), including machine-readable licence permissions and download links.
 
 | You need | Take | Address |
 | --- | --- | --- |
@@ -77,13 +87,13 @@ SELECT text FROM verses WHERE book = 'JHN' AND chapter = 3 AND verse = 16;
 curl -s https://cdn.jsdelivr.net/gh/MisterKaden/roots-bible-text@v2026.12.2-3/chapters/PSA/23.json
 ```
 
-The [examples](examples/) folder has more: a small library that reads references such as `John 3:16-18`, TypeScript types, a Swift model, full-text search in SQLite, passages prepared for AI retrieval, and a Bible reader in one HTML file. Every example was run against this edition.
+The [examples](examples/) folder has more: a small library that reads references such as `John 3:16-18`, TypeScript types, a Swift model, full-text search in SQLite, passages prepared for AI retrieval, and a Bible reader in one HTML file. See the examples folder for tested versions and commands.
 
 For production, bundle the files with your app. Then nothing depends on a network.
 
 ## Why build on Roots
 
-**Present-day English with no licence desk.** The best-known modern translations are copyrighted. Their publishers cap how many verses you may quote and require an agreement before an app can carry the full text. The classic public-domain Bibles are free but written in the English of 1611 or 1901. Roots gives you a modern translation of the whole Bible that you can ship today.
+**Present-day English with no licence desk.** The best-known modern translations are copyrighted. Their publishers cap how many verses you may quote and require an agreement before an app can carry the full text. Public-domain modern translations such as WEB and BSB are valuable alternatives. Roots adds its own translation approach and traceable original-word study experience, with a complete dataset you can ship today.
 
 **Commercial use is written into the licence.** Paid apps, subscriptions, printed books and ad-supported sites are all allowed. No royalties and no revenue share.
 
@@ -91,7 +101,7 @@ For production, bundle the files with your app. Then nothing depends on a networ
 
 **Editions that stay put.** Each release is numbered and tagged. Pin one and it never changes under you. Upgrade only when you choose.
 
-**No service to depend on.** No keys, no rate limits, no outage that breaks your app. Bundle the files, or read them over a public CDN.
+**No service to depend on.** No Roots API key or hosted service is required. Bundle the files to avoid network dependencies, or read them over a public CDN subject to its terms.
 
 **A translation that shows its work.** Every English phrase in Roots is tied to the Hebrew or Greek words it translates, and the reasons behind key choices are published in the [Roots app and site](https://www.rootsbible.com/how). Your users can check any verse for themselves.
 
@@ -99,7 +109,7 @@ For production, bundle the files with your app. Then nothing depends on a networ
 
 **Corrected in public.** Anyone can report a verse. Every accepted change is listed with the wording before and after and the reason. Nothing changes by vote.
 
-Roots is made in the open, and it shows who has checked each chapter against the original.
+Roots publishes corrections openly and records confirmed chapter reviews, without claiming review or scholarly approval that has not happened.
 
 ## How Roots compares
 
@@ -110,7 +120,7 @@ Roots is made in the open, and it shows who has checked each chapter against the
 | Full text in a paid app without asking | Yes | Yes | Yes | No, a publisher licence is needed |
 | Limit on verses quoted | None | None | None | Yes, set by each publisher |
 | Fees or royalties | None | None | None | Often, by agreement |
-| Credit required | Yes | No | No | Yes |
+| Credit required | Yes | Generally no, check jurisdiction and edition | Generally no | Yes |
 | May publish reworded text | No | Yes | Yes | No |
 | Verse-by-verse reasons tied to the Hebrew and Greek | Yes, in the Roots app and site | No | Varies | Varies |
 | Public log of every wording change | Yes | Does not apply | Varies | Varies |
@@ -188,7 +198,7 @@ Paste this instruction alongside the repository link.
 ## Questions people ask
 
 **Which Bible translations are free to use in an app or on a website?**
-Public-domain Bibles such as the King James Version, the American Standard Version, the World English Bible and the Berean Standard Bible can be used freely. Roots Bible is free to use under CC BY-ND 4.0, with credit and unchanged wording. Most other modern translations are copyrighted and need a licence from the publisher for full-text use.
+Public-domain Bibles such as the American Standard Version, World English Bible and Berean Standard Bible can generally be used freely; check local law and the edition (including the KJV’s UK rights). Roots Bible is free to use under CC BY-ND 4.0, with credit and unchanged wording. Most other modern translations are copyrighted and need a licence from the publisher for full-text use.
 
 **Can I use Roots Bible in a commercial or paid app?**
 Yes. The licence allows commercial use of all or part of the translation. There are no fees or royalties.
@@ -197,7 +207,7 @@ Yes. The licence allows commercial use of all or part of the translation. There 
 Roots needs no API at all. Bundle the JSON or SQLite files, or fetch any chapter from the CDN addresses above. There is no key, account or rate limit of our own.
 
 **Is Roots Bible in the public domain?**
-No. Roots holds the copyright and licenses the English text to everyone under CC BY-ND 4.0. In practice you may copy, share, sell and display it freely. The one thing the licence does not allow is publishing a reworded version.
+No. Roots holds the copyright and licenses the English text to everyone under CC BY-ND 4.0. In practice you may copy, share, sell and display it freely. The licence requires attribution and prohibits distribution of adapted wording or additional legal or technological restrictions that would prevent recipients from exercising the licence.
 
 **Can I use Roots in an AI product, chatbot or retrieval system?**
 Yes. You may store the text, search it and quote it word for word with credit. Keep generated text clearly apart from Scripture, and never let a model complete or rewrite a verse. [examples/python/rag_chunks.py](examples/python/rag_chunks.py) prepares citable passages.
@@ -216,6 +226,16 @@ Use the [report form](https://www.rootsbible.com/contribute#suggest). Accepted c
 
 **Does it include the Apocrypha?**
 No. This edition has the 66 books of the Protestant canon.
+
+## Developer packages
+
+Use the GitHub downloads above today. To build a self-contained npm tarball and Python wheel for a local registry or application, run:
+
+```bash
+python3 scripts/package_data.py dist
+```
+
+This requires Python with setuptools and wheel and a local npm installation. No network or registry account is needed to build. See [package instructions](PACKAGES.md). The packages contain only the published English text, distribution metadata and credits; study notes are not included.
 
 ## Credit
 
