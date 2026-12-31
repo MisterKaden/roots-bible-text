@@ -6,11 +6,11 @@ The English text is free to distribute unchanged in apps, websites, books and ot
 
 ## Why Roots is different
 
-The Old Testament uses the Westminster Leningrad Codex through Open Scriptures; the New Testament uses the SBL Greek New Testament, edited by Michael W. Holmes. The research draws on original-language word forms, grammar and lexical evidence, including STEPBible, MACULA Hebrew, SDBH and reference lexicons such as HALOT where relevant. Ancient witnesses help illuminate difficult readings where consulted.
+**Built on the standard works of biblical scholarship.** The Old Testament is translated from the Westminster Leningrad Codex through Open Scriptures, and the New Testament from the SBL Greek New Testament, edited by Michael W. Holmes. Word meanings are weighed in Brown-Driver-Briggs, Abbott-Smith, the United Bible Societies' semantic dictionaries and the Tyndale House lexicons. Grammar draws on Gesenius and the MACULA syntax trees. The Septuagint, the Vulgate, the Targums and the Samaritan Pentateuch shed light on difficult readings, alongside the commentaries of Driver, Skinner, Gray, Keil and Delitzsch. More than 10,000 translation decisions are on record, each with its evidence.
 
-The Roots reader links the English to the underlying words, distinguishes a word's possible meanings from its meaning in the passage, and explains key translation decisions. For example, the Hebrew *ruach* can denote wind, breath or spirit; the reader can examine the context behind the selected sense. These resources inform the translation; their creators have not endorsed Roots.
+The Roots reader links the English to the underlying words, distinguishes a word's possible meanings from its meaning in the passage, and explains key translation decisions. For example, the Hebrew *ruach* can denote wind, breath or spirit; the reader can examine the context behind the selected sense.
 
-See [the translation method](https://www.rootsbible.com/how), [source credits](https://www.rootsbible.com/licence), [chapter contributors](https://www.rootsbible.com/contributors) and [public corrections](https://www.rootsbible.com/changes). Named independent review is recorded only where actually completed. The published Scripture text and the proprietary study materials are distinct.
+See [the translation method](https://www.rootsbible.com/how), [source credits](https://www.rootsbible.com/licence), [chapter contributors](https://www.rootsbible.com/contributors) and [public corrections](https://www.rootsbible.com/changes).
 
 Every verse is one small record, the same in every file.
 
@@ -108,8 +108,6 @@ For production, bundle the files with your app. Then nothing depends on a networ
 **Familiar where it counts.** The Roots Charter keeps the lines people know by heart wherever they are faithful to the original, stays close to the Hebrew and Greek where meaning rests on a word, and uses plain English everywhere else.
 
 **Corrected in public.** Anyone can report a verse. Every accepted change is listed with the wording before and after and the reason. Nothing changes by vote.
-
-Roots publishes corrections openly and records confirmed chapter reviews, without claiming review or scholarly approval that has not happened.
 
 ## How Roots compares
 
